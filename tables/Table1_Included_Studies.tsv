@@ -1,0 +1,19 @@
+contrast_id	gse	study_group_id	geo_release_year	split	paradigm	tissue	stress_detail	n_control	n_treated	design_formula	n_input_genes	n_genes_after_filter	n_genes_with_padj	n_deg	n_up	n_down
+GSE134945	GSE134945	SG_GSE134945	2020	soil_discovery	soil_drought	leaf	WT drought vs control	3	3	~ condition	36007	19134	19131	1002	803	199
+GSE181083	GSE181083	SG_GSE181083	2022	soil_discovery	soil_drought	seedlings	Drought vs normal watering blocked by ZT	8	8	~ replicate_group + condition	24217	15174	15174	393	156	237
+GSE196602	GSE196602	SG_GSE196602	2022	soil_discovery	soil_drought	rosette leaf	14 days of water withholding	3	3	~ condition	27655	16371	16365	3489	1416	2073
+GSE201379	GSE201379	SG_GSE201379	2022	soil_discovery	soil_drought	shoot	5-day progressive drought vs day 0 without ethanol pretreatment	3	3	~ condition	27417	17658	17650	2483	1237	1246
+GSE206890	GSE206890	SG_GSE206890	2024	soil_discovery	soil_drought	rosette	Water deficit at sufficient nitrogen	6	6	~ condition	32833	18060	18036	205	36	169
+GSE220276	GSE220276	SG_GSE220276	2025	soil_discovery	soil_drought	whole rosette	Bulk1 vermiculite 30% SWC vs well-watered at time 0	3	3	~ condition	33341	14693	14686	1595	886	709
+GSE222529	GSE222529	SG_GSE222529	2025	soil_external	soil_drought	leaf	40% SWC drought vs control at ambient CO2	3	3	~ condition	28642	18140	18140	801	427	374
+GSE248433	GSE248433	SG_GSE248433	2026	soil_external	soil_drought	shoot	W3D6 shoot drought vs W3 shoot control	6	6	~ condition	27416	18905	18904	34	18	16
+GSE135607	GSE135607	SG_GSE135607	2021	mimic_aba	aba	seedlings	50 uM ABA for 3 h vs mock	3	3	~ condition	33602	20761	20758	5928	2551	3377
+GSE225062	GSE225062	SG_GSE225062	2023	mimic_aba	aba	seedlings	100 uM ABA for 4 h vs mock. RSEM expected_count rounded half up for integer counts.	3	3	~ condition	32833	19941	19935	4593	2858	1735
+GSE236189	GSE236189	SG_GSE236189	2026	mimic_aba	aba	seedlings	ABA at 4 h vs untreated at 0 h	3	3	~ condition	23911	20624	20620	2196	1367	829
+GSE60870	GSE60870	SG_GSE60870	2021	mimic_mannitol	mannitol	first leaf pair	25 mM mannitol vs control medium at 10 DAS	3	3	~ condition	28642	16001	15996	413	286	127
+GSE306047	GSE306047	SG_GSE306047	2025	mimic_mannitol	mannitol	seeds	300 mM mannitol for 12 h vs water imbibition	3	3	~ condition	36795	17829	17829	1311	689	622
+GSE339443	GSE339443	SG_GSE339443	2026	mimic_mannitol	mannitol	whole seedlings	250 mM D-mannitol for 7 days vs basal medium	3	3	~ condition	26655	21320	21317	1516	650	866
+GSE220276_Bulk3	GSE220276	SG_GSE220276	2025	paired_plate_sensitivity	plate_low_water	leaf	Bulk3 plate stress 25% vs well-watered at time 0	3	3	~ condition	33341	18550	18528	6829	3484	3345
+GSE339580_salt	GSE339580	SG_GSE339580	NA	challenge_non_drought	salt	NA	200 mM NaCl vs MS control	3	3	~ condition	32833	21297	21297	4582	2355	2227
+GSE339580_heat	GSE339580	SG_GSE339580	NA	challenge_non_drought	heat	NA	39 C vs 23 C	3	3	~ condition	32833	20688	20688	8081	3310	4771
+GSE311803	GSE311803	SG_GSE311803	NA	challenge_non_drought	heat	root tip	31 C vs 22 C at 1 day	5	5	~ condition	37122	21610	21610	2499	1206	1293

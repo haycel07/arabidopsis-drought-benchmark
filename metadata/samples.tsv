@@ -1,0 +1,135 @@
+sample_uid	contrast_id	gse	study_group_id	split	paradigm	tissue	genotype	condition	replicate_group	raw_count_file	count_column	gsm
+GSE134945__CK_WT_1_count	GSE134945	GSE134945	SG_GSE134945	soil_discovery	soil_drought	leaf	Col-0	control	NA	GSE134945_readcount.xlsx	CK_WT_1_count	GSM3980153
+GSE134945__CK_WT_2_count	GSE134945	GSE134945	SG_GSE134945	soil_discovery	soil_drought	leaf	Col-0	control	NA	GSE134945_readcount.xlsx	CK_WT_2_count	GSM3980154
+GSE134945__CK_WT_3_count	GSE134945	GSE134945	SG_GSE134945	soil_discovery	soil_drought	leaf	Col-0	control	NA	GSE134945_readcount.xlsx	CK_WT_3_count	GSM3980155
+GSE134945__Dr_WT_1_count	GSE134945	GSE134945	SG_GSE134945	soil_discovery	soil_drought	leaf	Col-0	treated	NA	GSE134945_readcount.xlsx	Dr_WT_1_count	GSM3980159
+GSE134945__Dr_WT_2_count	GSE134945	GSE134945	SG_GSE134945	soil_discovery	soil_drought	leaf	Col-0	treated	NA	GSE134945_readcount.xlsx	Dr_WT_2_count	GSM3980160
+GSE134945__Dr_WT_3_count	GSE134945	GSE134945	SG_GSE134945	soil_discovery	soil_drought	leaf	Col-0	treated	NA	GSE134945_readcount.xlsx	Dr_WT_3_count	GSM3980161
+GSE181083__COL4c0	GSE181083	GSE181083	SG_GSE181083	soil_discovery	soil_drought	seedlings	Col-0	control	ZT1	GSE181083_extended_countsUnique.csv.gz	COL4c0	GSM5484371
+GSE181083__COL4c1	GSE181083	GSE181083	SG_GSE181083	soil_discovery	soil_drought	seedlings	Col-0	control	ZT1	GSE181083_extended_countsUnique.csv.gz	COL4c1	GSM5484372
+GSE181083__COL5c0	GSE181083	GSE181083	SG_GSE181083	soil_discovery	soil_drought	seedlings	Col-0	control	ZT8	GSE181083_extended_countsUnique.csv.gz	COL5c0	GSM5484375
+GSE181083__COL5c1	GSE181083	GSE181083	SG_GSE181083	soil_discovery	soil_drought	seedlings	Col-0	control	ZT8	GSE181083_extended_countsUnique.csv.gz	COL5c1	GSM5484376
+GSE181083__COL6c0	GSE181083	GSE181083	SG_GSE181083	soil_discovery	soil_drought	seedlings	Col-0	control	ZT12	GSE181083_extended_countsUnique.csv.gz	COL6c0	GSM5484379
+GSE181083__COL6c1	GSE181083	GSE181083	SG_GSE181083	soil_discovery	soil_drought	seedlings	Col-0	control	ZT12	GSE181083_extended_countsUnique.csv.gz	COL6c1	GSM5484380
+GSE181083__COL7c0	GSE181083	GSE181083	SG_GSE181083	soil_discovery	soil_drought	seedlings	Col-0	control	ZT16	GSE181083_extended_countsUnique.csv.gz	COL7c0	GSM5484383
+GSE181083__COL7c1	GSE181083	GSE181083	SG_GSE181083	soil_discovery	soil_drought	seedlings	Col-0	control	ZT16	GSE181083_extended_countsUnique.csv.gz	COL7c1	GSM5484384
+GSE181083__COL4t0	GSE181083	GSE181083	SG_GSE181083	soil_discovery	soil_drought	seedlings	Col-0	treated	ZT1	GSE181083_extended_countsUnique.csv.gz	COL4t0	GSM5484373
+GSE181083__COL4t1	GSE181083	GSE181083	SG_GSE181083	soil_discovery	soil_drought	seedlings	Col-0	treated	ZT1	GSE181083_extended_countsUnique.csv.gz	COL4t1	GSM5484374
+GSE181083__COL5t0	GSE181083	GSE181083	SG_GSE181083	soil_discovery	soil_drought	seedlings	Col-0	treated	ZT8	GSE181083_extended_countsUnique.csv.gz	COL5t0	GSM5484377
+GSE181083__COL5t1	GSE181083	GSE181083	SG_GSE181083	soil_discovery	soil_drought	seedlings	Col-0	treated	ZT8	GSE181083_extended_countsUnique.csv.gz	COL5t1	GSM5484378
+GSE181083__COL6t0	GSE181083	GSE181083	SG_GSE181083	soil_discovery	soil_drought	seedlings	Col-0	treated	ZT12	GSE181083_extended_countsUnique.csv.gz	COL6t0	GSM5484381
+GSE181083__COL6t1	GSE181083	GSE181083	SG_GSE181083	soil_discovery	soil_drought	seedlings	Col-0	treated	ZT12	GSE181083_extended_countsUnique.csv.gz	COL6t1	GSM5484382
+GSE181083__COL7t0	GSE181083	GSE181083	SG_GSE181083	soil_discovery	soil_drought	seedlings	Col-0	treated	ZT16	GSE181083_extended_countsUnique.csv.gz	COL7t0	GSM5484385
+GSE181083__COL7t1	GSE181083	GSE181083	SG_GSE181083	soil_discovery	soil_drought	seedlings	Col-0	treated	ZT16	GSE181083_extended_countsUnique.csv.gz	COL7t1	GSM5484386
+GSE196602__Col_C1	GSE196602	GSE196602	SG_GSE196602	soil_discovery	soil_drought	rosette leaf	Col-0	control	NA	GSE196602_RAW.tar::GSM5893510_Col_C1trimmedmapping-Extractednucleotidesequences_Col_C1_single_GE_.csv.gz	Unique gene reads	GSM5893510
+GSE196602__Col_C2	GSE196602	GSE196602	SG_GSE196602	soil_discovery	soil_drought	rosette leaf	Col-0	control	NA	GSE196602_RAW.tar::GSM5893511_Col_C2trimmedmapping-Extractednucleotidesequences_Col_C2_single_GE_.csv.gz	Unique gene reads	GSM5893511
+GSE196602__Col_C3	GSE196602	GSE196602	SG_GSE196602	soil_discovery	soil_drought	rosette leaf	Col-0	control	NA	GSE196602_RAW.tar::GSM5893512_Col_C3trimmedmapping-Extractednucleotidesequences_Col_C3_single_GE_.csv.gz	Unique gene reads	GSM5893512
+GSE196602__Col_D4	GSE196602	GSE196602	SG_GSE196602	soil_discovery	soil_drought	rosette leaf	Col-0	treated	NA	GSE196602_RAW.tar::GSM5893513_Col_D4trimmedmapping-Extractednucleotidesequences_Col_D4_single_GE_.csv.gz	Unique gene reads	GSM5893513
+GSE196602__Col_D5	GSE196602	GSE196602	SG_GSE196602	soil_discovery	soil_drought	rosette leaf	Col-0	treated	NA	GSE196602_RAW.tar::GSM5893514_Col_D5trimmedmapping-Extractednucleotidesequences_Col_D5_single_GE_.csv.gz	Unique gene reads	GSM5893514
+GSE196602__Col_D6	GSE196602	GSE196602	SG_GSE196602	soil_discovery	soil_drought	rosette leaf	Col-0	treated	NA	GSE196602_RAW.tar::GSM5893515_Col_D6trimmedmapping-Extractednucleotidesequences_Col_D6_single_GE_.csv.gz	Unique gene reads	GSM5893515
+GSE201379__C_0D_1	GSE201379	GSE201379	SG_GSE201379	soil_discovery	soil_drought	shoot	Col-0	control	NA	GSE201379_raw_gene_counts_matrix.txt.gz	C_0D_1	GSM6062271
+GSE201379__C_0D_2	GSE201379	GSE201379	SG_GSE201379	soil_discovery	soil_drought	shoot	Col-0	control	NA	GSE201379_raw_gene_counts_matrix.txt.gz	C_0D_2	GSM6062272
+GSE201379__C_0D_3	GSE201379	GSE201379	SG_GSE201379	soil_discovery	soil_drought	shoot	Col-0	control	NA	GSE201379_raw_gene_counts_matrix.txt.gz	C_0D_3	GSM6062273
+GSE201379__C_5D_1	GSE201379	GSE201379	SG_GSE201379	soil_discovery	soil_drought	shoot	Col-0	treated	NA	GSE201379_raw_gene_counts_matrix.txt.gz	C_5D_1	GSM6062280
+GSE201379__C_5D_2	GSE201379	GSE201379	SG_GSE201379	soil_discovery	soil_drought	shoot	Col-0	treated	NA	GSE201379_raw_gene_counts_matrix.txt.gz	C_5D_2	GSM6062281
+GSE201379__C_5D_3	GSE201379	GSE201379	SG_GSE201379	soil_discovery	soil_drought	shoot	Col-0	treated	NA	GSE201379_raw_gene_counts_matrix.txt.gz	C_5D_3	GSM6062282
+GSE206890__Col-0_W+N+_P3ID33_b	GSE206890	GSE206890	SG_GSE206890	soil_discovery	soil_drought	rosette	Col-0	control	NA	GSE206890_RNA_counts_raw.tsv.gz	Col-0_W+N+_P3ID33_b	GSM6266506
+GSE206890__Col-0_W+N+_P3ID33_d	GSE206890	GSE206890	SG_GSE206890	soil_discovery	soil_drought	rosette	Col-0	control	NA	GSE206890_RNA_counts_raw.tsv.gz	Col-0_W+N+_P3ID33_d	GSM6266528
+GSE206890__Col-0_W+N+_P3ID33_f	GSE206890	GSE206890	SG_GSE206890	soil_discovery	soil_drought	rosette	Col-0	control	NA	GSE206890_RNA_counts_raw.tsv.gz	Col-0_W+N+_P3ID33_f	GSM6266550
+GSE206890__Col-0_W+N+_P3ID34_a	GSE206890	GSE206890	SG_GSE206890	soil_discovery	soil_drought	rosette	Col-0	control	NA	GSE206890_RNA_counts_raw.tsv.gz	Col-0_W+N+_P3ID34_a	GSM6266474
+GSE206890__Col-0_W+N+_P3ID34_c	GSE206890	GSE206890	SG_GSE206890	soil_discovery	soil_drought	rosette	Col-0	control	NA	GSE206890_RNA_counts_raw.tsv.gz	Col-0_W+N+_P3ID34_c	GSM6266517
+GSE206890__Col-0_W+N+_P3ID34_e	GSE206890	GSE206890	SG_GSE206890	soil_discovery	soil_drought	rosette	Col-0	control	NA	GSE206890_RNA_counts_raw.tsv.gz	Col-0_W+N+_P3ID34_e	GSM6266539
+GSE206890__Col-0_W-N+_P3ID33_a	GSE206890	GSE206890	SG_GSE206890	soil_discovery	soil_drought	rosette	Col-0	treated	NA	GSE206890_RNA_counts_raw.tsv.gz	Col-0_W-N+_P3ID33_a	GSM6266561
+GSE206890__Col-0_W-N+_P3ID33_d	GSE206890	GSE206890	SG_GSE206890	soil_discovery	soil_drought	rosette	Col-0	treated	NA	GSE206890_RNA_counts_raw.tsv.gz	Col-0_W-N+_P3ID33_d	GSM6266475
+GSE206890__Col-0_W-N+_P3ID33_e	GSE206890	GSE206890	SG_GSE206890	soil_discovery	soil_drought	rosette	Col-0	treated	NA	GSE206890_RNA_counts_raw.tsv.gz	Col-0_W-N+_P3ID33_e	GSM6266486
+GSE206890__Col-0_W-N+_P3ID34_b	GSE206890	GSE206890	SG_GSE206890	soil_discovery	soil_drought	rosette	Col-0	treated	NA	GSE206890_RNA_counts_raw.tsv.gz	Col-0_W-N+_P3ID34_b	GSM6266572
+GSE206890__Col-0_W-N+_P3ID34_c	GSE206890	GSE206890	SG_GSE206890	soil_discovery	soil_drought	rosette	Col-0	treated	NA	GSE206890_RNA_counts_raw.tsv.gz	Col-0_W-N+_P3ID34_c	GSM6266583
+GSE206890__Col-0_W-N+_P3ID34_f	GSE206890	GSE206890	SG_GSE206890	soil_discovery	soil_drought	rosette	Col-0	treated	NA	GSE206890_RNA_counts_raw.tsv.gz	Col-0_W-N+_P3ID34_f	GSM6266497
+GSE220276__Bulk1_ww-0-1	GSE220276	GSE220276	SG_GSE220276	soil_discovery	soil_drought	whole rosette	Col-0	control	NA	GSE220276_Bulk1_Raw_Counts.txt.gz	Bulk1_ww-0-1	GSM6797693
+GSE220276__Bulk1_ww-0-2	GSE220276	GSE220276	SG_GSE220276	soil_discovery	soil_drought	whole rosette	Col-0	control	NA	GSE220276_Bulk1_Raw_Counts.txt.gz	Bulk1_ww-0-2	GSM6797694
+GSE220276__Bulk1_ww-0-3	GSE220276	GSE220276	SG_GSE220276	soil_discovery	soil_drought	whole rosette	Col-0	control	NA	GSE220276_Bulk1_Raw_Counts.txt.gz	Bulk1_ww-0-3	GSM6797695
+GSE220276__Bulk1_D30-1	GSE220276	GSE220276	SG_GSE220276	soil_discovery	soil_drought	whole rosette	Col-0	treated	NA	GSE220276_Bulk1_Raw_Counts.txt.gz	Bulk1_D30-1	GSM6797666
+GSE220276__Bulk1_D30-2	GSE220276	GSE220276	SG_GSE220276	soil_discovery	soil_drought	whole rosette	Col-0	treated	NA	GSE220276_Bulk1_Raw_Counts.txt.gz	Bulk1_D30-2	GSM6797667
+GSE220276__Bulk1_D30-3	GSE220276	GSE220276	SG_GSE220276	soil_discovery	soil_drought	whole rosette	Col-0	treated	NA	GSE220276_Bulk1_Raw_Counts.txt.gz	Bulk1_D30-3	GSM6797668
+GSE222529__Ambient_CO2_replicate1	GSE222529	GSE222529	SG_GSE222529	soil_external	soil_drought	leaf	Col-0	control	NA	GSE222529_RAW.tar::GSM6925507_Ambient_CO2_replicate1.txt.gz	Ambient CO2_replicate1_ ATTACTCG_L001_R1_001 RNA-Seq - Expression values	GSM6925507
+GSE222529__Ambient_CO2_replicate2	GSE222529	GSE222529	SG_GSE222529	soil_external	soil_drought	leaf	Col-0	control	NA	GSE222529_RAW.tar::GSM6925508_Ambient_CO2_replicate2.txt.gz	Ambient CO2_replicate2_ TCCGGAGA_L001_R1_001 RNA-Seq - Expression values	GSM6925508
+GSE222529__Ambient_CO2_replicate3	GSE222529	GSE222529	SG_GSE222529	soil_external	soil_drought	leaf	Col-0	control	NA	GSE222529_RAW.tar::GSM6925510_Ambient_CO2_replicate3.txt.gz	Ambient CO2_replicate3_ 3CGCTCATT_L001_R1_001 RNA-Seq - Expression values	GSM6925510
+GSE222529__Ambient_CO2_+_Drought_stress_replicate1	GSE222529	GSE222529	SG_GSE222529	soil_external	soil_drought	leaf	Col-0	treated	NA	GSE222529_RAW.tar::GSM6925511_Ambient_CO2_+_Drought_stress_replicate1.txt.gz	Ambient CO2 + Drought stress_replicate1_ CTGAAGCT_L001_R1_001 RNA-Seq - Expression values	GSM6925511
+GSE222529__Ambient_CO2_+_Drought_stress_replicate2	GSE222529	GSE222529	SG_GSE222529	soil_external	soil_drought	leaf	Col-0	treated	NA	GSE222529_RAW.tar::GSM6925512_Ambient_CO2_+_Drought_stress_replicate2.txt.gz	Ambient CO2 + Drought stress_replicate2_ TAATGCGC_L001_R1_001 RNA-Seq - Expression values	GSM6925512
+GSE222529__Ambient_CO2_+_Drought_stress_replicate3	GSE222529	GSE222529	SG_GSE222529	soil_external	soil_drought	leaf	Col-0	treated	NA	GSE222529_RAW.tar::GSM6925514_Ambient_CO2_+_Drought_stress_replicate3.txt.gz	Ambient CO2 + Drought stress_replicate3_ CGGCTATG_L001_R1_001 RNA-Seq - Expression values	GSM6925514
+GSE248433__g307	GSE248433	GSE248433	SG_GSE248433	soil_external	soil_drought	shoot	Col-0	control	NA	GSE248433_lasy-seq_map_result_rawCounts_1-butanol.txt.gz	g307	GSM7913906
+GSE248433__g308	GSE248433	GSE248433	SG_GSE248433	soil_external	soil_drought	shoot	Col-0	control	NA	GSE248433_lasy-seq_map_result_rawCounts_1-butanol.txt.gz	g308	GSM7913907
+GSE248433__g309	GSE248433	GSE248433	SG_GSE248433	soil_external	soil_drought	shoot	Col-0	control	NA	GSE248433_lasy-seq_map_result_rawCounts_1-butanol.txt.gz	g309	GSM7913908
+GSE248433__g310	GSE248433	GSE248433	SG_GSE248433	soil_external	soil_drought	shoot	Col-0	control	NA	GSE248433_lasy-seq_map_result_rawCounts_1-butanol.txt.gz	g310	GSM7913909
+GSE248433__g311	GSE248433	GSE248433	SG_GSE248433	soil_external	soil_drought	shoot	Col-0	control	NA	GSE248433_lasy-seq_map_result_rawCounts_1-butanol.txt.gz	g311	GSM7913910
+GSE248433__g312	GSE248433	GSE248433	SG_GSE248433	soil_external	soil_drought	shoot	Col-0	control	NA	GSE248433_lasy-seq_map_result_rawCounts_1-butanol.txt.gz	g312	GSM7913911
+GSE248433__g319	GSE248433	GSE248433	SG_GSE248433	soil_external	soil_drought	shoot	Col-0	treated	NA	GSE248433_lasy-seq_map_result_rawCounts_1-butanol.txt.gz	g319	GSM7913918
+GSE248433__g320	GSE248433	GSE248433	SG_GSE248433	soil_external	soil_drought	shoot	Col-0	treated	NA	GSE248433_lasy-seq_map_result_rawCounts_1-butanol.txt.gz	g320	GSM7913919
+GSE248433__g321	GSE248433	GSE248433	SG_GSE248433	soil_external	soil_drought	shoot	Col-0	treated	NA	GSE248433_lasy-seq_map_result_rawCounts_1-butanol.txt.gz	g321	GSM7913920
+GSE248433__g322	GSE248433	GSE248433	SG_GSE248433	soil_external	soil_drought	shoot	Col-0	treated	NA	GSE248433_lasy-seq_map_result_rawCounts_1-butanol.txt.gz	g322	GSM7913921
+GSE248433__g323	GSE248433	GSE248433	SG_GSE248433	soil_external	soil_drought	shoot	Col-0	treated	NA	GSE248433_lasy-seq_map_result_rawCounts_1-butanol.txt.gz	g323	GSM7913922
+GSE248433__g324	GSE248433	GSE248433	SG_GSE248433	soil_external	soil_drought	shoot	Col-0	treated	NA	GSE248433_lasy-seq_map_result_rawCounts_1-butanol.txt.gz	g324	GSM7913923
+GSE135607__JKZ218_3664_WT_0h_r1.bam	GSE135607	GSE135607	SG_GSE135607	mimic_aba	aba	seedlings	Col-0	control	NA	GSE135607_JKZ218_featureCounts_output.txt.gz	JKZ218_3664_WT_0h_r1.bam	GSM4023275
+GSE135607__JKZ218_3665_WT_0h_r2.bam	GSE135607	GSE135607	SG_GSE135607	mimic_aba	aba	seedlings	Col-0	control	NA	GSE135607_JKZ218_featureCounts_output.txt.gz	JKZ218_3665_WT_0h_r2.bam	GSM4023276
+GSE135607__JKZ218_3666_WT_0h_r3.bam	GSE135607	GSE135607	SG_GSE135607	mimic_aba	aba	seedlings	Col-0	control	NA	GSE135607_JKZ218_featureCounts_output.txt.gz	JKZ218_3666_WT_0h_r3.bam	GSM4023277
+GSE135607__JKZ218_3670_WT_ABA_r1.bam	GSE135607	GSE135607	SG_GSE135607	mimic_aba	aba	seedlings	Col-0	treated	NA	GSE135607_JKZ218_featureCounts_output.txt.gz	JKZ218_3670_WT_ABA_r1.bam	GSM4023281
+GSE135607__JKZ218_3671_WT_ABA_r2.bam	GSE135607	GSE135607	SG_GSE135607	mimic_aba	aba	seedlings	Col-0	treated	NA	GSE135607_JKZ218_featureCounts_output.txt.gz	JKZ218_3671_WT_ABA_r2.bam	GSM4023282
+GSE135607__JKZ218_3672_WT_ABA_r3.bam	GSE135607	GSE135607	SG_GSE135607	mimic_aba	aba	seedlings	Col-0	treated	NA	GSE135607_JKZ218_featureCounts_output.txt.gz	JKZ218_3672_WT_ABA_r3.bam	GSM4023283
+GSE225062__WT-Mock-1	GSE225062	GSE225062	SG_GSE225062	mimic_aba	aba	seedlings	Col-0	control	NA	GSE225062_RAW.tar::GSM7038586_WT-Mock-1.genes.results.txt.gz	expected_count	GSM7038586
+GSE225062__WT-Mock-2	GSE225062	GSE225062	SG_GSE225062	mimic_aba	aba	seedlings	Col-0	control	NA	GSE225062_RAW.tar::GSM7038587_WT-Mock-2.genes.results.txt.gz	expected_count	GSM7038587
+GSE225062__WT-Mock-3	GSE225062	GSE225062	SG_GSE225062	mimic_aba	aba	seedlings	Col-0	control	NA	GSE225062_RAW.tar::GSM7038588_WT-Mock-3.genes.results.txt.gz	expected_count	GSM7038588
+GSE225062__WT-ABA-04H-1	GSE225062	GSE225062	SG_GSE225062	mimic_aba	aba	seedlings	Col-0	treated	NA	GSE225062_RAW.tar::GSM7038592_WT-ABA-04H-1.genes.results.txt.gz	expected_count	GSM7038592
+GSE225062__WT-ABA-04H-2	GSE225062	GSE225062	SG_GSE225062	mimic_aba	aba	seedlings	Col-0	treated	NA	GSE225062_RAW.tar::GSM7038593_WT-ABA-04H-2.genes.results.txt.gz	expected_count	GSM7038593
+GSE225062__WT-ABA-04H-3	GSE225062	GSE225062	SG_GSE225062	mimic_aba	aba	seedlings	Col-0	treated	NA	GSE225062_RAW.tar::GSM7038594_WT-ABA-04H-3.genes.results.txt.gz	expected_count	GSM7038594
+GSE236189__Col0-0h-1	GSE236189	GSE236189	SG_GSE236189	mimic_aba	aba	seedlings	Col-0	control	NA	GSE236189_Col0-hda9-RNA-seq.csv.gz	Col0-0h-1	GSM7519507
+GSE236189__Col0-0h-2	GSE236189	GSE236189	SG_GSE236189	mimic_aba	aba	seedlings	Col-0	control	NA	GSE236189_Col0-hda9-RNA-seq.csv.gz	Col0-0h-2	GSM7519508
+GSE236189__Col0-0h-3	GSE236189	GSE236189	SG_GSE236189	mimic_aba	aba	seedlings	Col-0	control	NA	GSE236189_Col0-hda9-RNA-seq.csv.gz	Col0-0h-3	GSM7519509
+GSE236189__Col0-4h-1	GSE236189	GSE236189	SG_GSE236189	mimic_aba	aba	seedlings	Col-0	treated	NA	GSE236189_Col0-hda9-RNA-seq.csv.gz	Col0-4h-1	GSM7519510
+GSE236189__Col0-4h-2	GSE236189	GSE236189	SG_GSE236189	mimic_aba	aba	seedlings	Col-0	treated	NA	GSE236189_Col0-hda9-RNA-seq.csv.gz	Col0-4h-2	GSM7519511
+GSE236189__Col0-4h-3	GSE236189	GSE236189	SG_GSE236189	mimic_aba	aba	seedlings	Col-0	treated	NA	GSE236189_Col0-hda9-RNA-seq.csv.gz	Col0-4h-3	GSM7519512
+GSE60870__SAMPLE 1	GSE60870	GSE60870	SG_GSE60870	mimic_mannitol	mannitol	first leaf pair	Col-0	control	NA	GSE60870_non_normalized.txt.gz	SAMPLE 1	NA
+GSE60870__SAMPLE 2	GSE60870	GSE60870	SG_GSE60870	mimic_mannitol	mannitol	first leaf pair	Col-0	control	NA	GSE60870_non_normalized.txt.gz	SAMPLE 2	NA
+GSE60870__SAMPLE 3	GSE60870	GSE60870	SG_GSE60870	mimic_mannitol	mannitol	first leaf pair	Col-0	control	NA	GSE60870_non_normalized.txt.gz	SAMPLE 3	NA
+GSE60870__SAMPLE 4	GSE60870	GSE60870	SG_GSE60870	mimic_mannitol	mannitol	first leaf pair	Col-0	treated	NA	GSE60870_non_normalized.txt.gz	SAMPLE 4	NA
+GSE60870__SAMPLE 5	GSE60870	GSE60870	SG_GSE60870	mimic_mannitol	mannitol	first leaf pair	Col-0	treated	NA	GSE60870_non_normalized.txt.gz	SAMPLE 5	NA
+GSE60870__SAMPLE 6	GSE60870	GSE60870	SG_GSE60870	mimic_mannitol	mannitol	first leaf pair	Col-0	treated	NA	GSE60870_non_normalized.txt.gz	SAMPLE 6	NA
+GSE306047__Col-ck_1	GSE306047	GSE306047	SG_GSE306047	mimic_mannitol	mannitol	seeds	Col-0	control	NA	GSE306047_allSample.count.xlsx	Col-ck_1	GSM9192068
+GSE306047__Col-ck_2	GSE306047	GSE306047	SG_GSE306047	mimic_mannitol	mannitol	seeds	Col-0	control	NA	GSE306047_allSample.count.xlsx	Col-ck_2	GSM9192069
+GSE306047__Col-ck_3	GSE306047	GSE306047	SG_GSE306047	mimic_mannitol	mannitol	seeds	Col-0	control	NA	GSE306047_allSample.count.xlsx	Col-ck_3	GSM9192070
+GSE306047__Col-M_1	GSE306047	GSE306047	SG_GSE306047	mimic_mannitol	mannitol	seeds	Col-0	treated	NA	GSE306047_allSample.count.xlsx	Col-M_1	GSM9192071
+GSE306047__Col-M_2	GSE306047	GSE306047	SG_GSE306047	mimic_mannitol	mannitol	seeds	Col-0	treated	NA	GSE306047_allSample.count.xlsx	Col-M_2	GSM9192072
+GSE306047__Col-M_3	GSE306047	GSE306047	SG_GSE306047	mimic_mannitol	mannitol	seeds	Col-0	treated	NA	GSE306047_allSample.count.xlsx	Col-M_3	GSM9192073
+GSE339443__WT_Control_rep1	GSE339443	GSE339443	SG_GSE339443	mimic_mannitol	mannitol	whole seedlings	Col-0	control	NA	GSE339443_Arabidopsis_WT_mannitol_raw_counts.tsv.gz	WT_Control_rep1	GSM9895817
+GSE339443__WT_Control_rep2	GSE339443	GSE339443	SG_GSE339443	mimic_mannitol	mannitol	whole seedlings	Col-0	control	NA	GSE339443_Arabidopsis_WT_mannitol_raw_counts.tsv.gz	WT_Control_rep2	GSM9895818
+GSE339443__WT_Control_rep3	GSE339443	GSE339443	SG_GSE339443	mimic_mannitol	mannitol	whole seedlings	Col-0	control	NA	GSE339443_Arabidopsis_WT_mannitol_raw_counts.tsv.gz	WT_Control_rep3	GSM9895819
+GSE339443__WT_Mannitol_rep1	GSE339443	GSE339443	SG_GSE339443	mimic_mannitol	mannitol	whole seedlings	Col-0	treated	NA	GSE339443_Arabidopsis_WT_mannitol_raw_counts.tsv.gz	WT_Mannitol_rep1	GSM9895820
+GSE339443__WT_Mannitol_rep2	GSE339443	GSE339443	SG_GSE339443	mimic_mannitol	mannitol	whole seedlings	Col-0	treated	NA	GSE339443_Arabidopsis_WT_mannitol_raw_counts.tsv.gz	WT_Mannitol_rep2	GSM9895821
+GSE339443__WT_Mannitol_rep3	GSE339443	GSE339443	SG_GSE339443	mimic_mannitol	mannitol	whole seedlings	Col-0	treated	NA	GSE339443_Arabidopsis_WT_mannitol_raw_counts.tsv.gz	WT_Mannitol_rep3	GSM9895822
+GSE220276_Bulk3__Bulk3_W_0-1	GSE220276_Bulk3	GSE220276	SG_GSE220276	paired_plate_sensitivity	plate_low_water	leaf	Col-0	control	NA	GSE220276_Bulk3_RAW_Counts.txt.gz	Bulk3_W_0-1	GSM6797744
+GSE220276_Bulk3__Bulk3_W_0-2	GSE220276_Bulk3	GSE220276	SG_GSE220276	paired_plate_sensitivity	plate_low_water	leaf	Col-0	control	NA	GSE220276_Bulk3_RAW_Counts.txt.gz	Bulk3_W_0-2	GSM6797745
+GSE220276_Bulk3__Bulk3_W_0-3	GSE220276_Bulk3	GSE220276	SG_GSE220276	paired_plate_sensitivity	plate_low_water	leaf	Col-0	control	NA	GSE220276_Bulk3_RAW_Counts.txt.gz	Bulk3_W_0-3	GSM6797746
+GSE220276_Bulk3__Bulk3_D_25%-1	GSE220276_Bulk3	GSE220276	SG_GSE220276	paired_plate_sensitivity	plate_low_water	leaf	Col-0	treated	NA	GSE220276_Bulk3_RAW_Counts.txt.gz	Bulk3_D_25%-1	GSM6797747
+GSE220276_Bulk3__Bulk3_D_25%-2	GSE220276_Bulk3	GSE220276	SG_GSE220276	paired_plate_sensitivity	plate_low_water	leaf	Col-0	treated	NA	GSE220276_Bulk3_RAW_Counts.txt.gz	Bulk3_D_25%-2	GSM6797748
+GSE220276_Bulk3__Bulk3_D_25%-3	GSE220276_Bulk3	GSE220276	SG_GSE220276	paired_plate_sensitivity	plate_low_water	leaf	Col-0	treated	NA	GSE220276_Bulk3_RAW_Counts.txt.gz	Bulk3_D_25%-3	GSM6797749
+GSE339580_salt__WT-1-MS	GSE339580_salt	GSE339580	SG_GSE339580	challenge_non_drought	salt	NA	Col-0	control	NA	GSE339580_gene_count.txt.gz	WT-1-MS	NA
+GSE339580_salt__WT-2-MS	GSE339580_salt	GSE339580	SG_GSE339580	challenge_non_drought	salt	NA	Col-0	control	NA	GSE339580_gene_count.txt.gz	WT-2-MS	NA
+GSE339580_salt__WT-3-MS	GSE339580_salt	GSE339580	SG_GSE339580	challenge_non_drought	salt	NA	Col-0	control	NA	GSE339580_gene_count.txt.gz	WT-3-MS	NA
+GSE339580_salt__WT-1-Na	GSE339580_salt	GSE339580	SG_GSE339580	challenge_non_drought	salt	NA	Col-0	treated	NA	GSE339580_gene_count.txt.gz	WT-1-Na	NA
+GSE339580_salt__WT-2-Na	GSE339580_salt	GSE339580	SG_GSE339580	challenge_non_drought	salt	NA	Col-0	treated	NA	GSE339580_gene_count.txt.gz	WT-2-Na	NA
+GSE339580_salt__WT-3-Na	GSE339580_salt	GSE339580	SG_GSE339580	challenge_non_drought	salt	NA	Col-0	treated	NA	GSE339580_gene_count.txt.gz	WT-3-Na	NA
+GSE339580_heat__WT-1-23	GSE339580_heat	GSE339580	SG_GSE339580	challenge_non_drought	heat	NA	Col-0	control	NA	GSE339580_gene_count.txt.gz	WT-1-23	NA
+GSE339580_heat__WT-2-23	GSE339580_heat	GSE339580	SG_GSE339580	challenge_non_drought	heat	NA	Col-0	control	NA	GSE339580_gene_count.txt.gz	WT-2-23	NA
+GSE339580_heat__WT-3-23	GSE339580_heat	GSE339580	SG_GSE339580	challenge_non_drought	heat	NA	Col-0	control	NA	GSE339580_gene_count.txt.gz	WT-3-23	NA
+GSE339580_heat__WT-1-39	GSE339580_heat	GSE339580	SG_GSE339580	challenge_non_drought	heat	NA	Col-0	treated	NA	GSE339580_gene_count.txt.gz	WT-1-39	NA
+GSE339580_heat__WT-2-39	GSE339580_heat	GSE339580	SG_GSE339580	challenge_non_drought	heat	NA	Col-0	treated	NA	GSE339580_gene_count.txt.gz	WT-2-39	NA
+GSE339580_heat__WT-3-39	GSE339580_heat	GSE339580	SG_GSE339580	challenge_non_drought	heat	NA	Col-0	treated	NA	GSE339580_gene_count.txt.gz	WT-3-39	NA
+GSE311803__Sample_LGL25-CJ01	GSE311803	GSE311803	SG_GSE311803	challenge_non_drought	heat	root tip	Col-0	control	NA	GSE311803_raw_counts.txt.gz	Sample_LGL25-CJ01	NA
+GSE311803__Sample_LGL25-CJ02	GSE311803	GSE311803	SG_GSE311803	challenge_non_drought	heat	root tip	Col-0	control	NA	GSE311803_raw_counts.txt.gz	Sample_LGL25-CJ02	NA
+GSE311803__Sample_LGL25-CJ03	GSE311803	GSE311803	SG_GSE311803	challenge_non_drought	heat	root tip	Col-0	control	NA	GSE311803_raw_counts.txt.gz	Sample_LGL25-CJ03	NA
+GSE311803__Sample_LGL25-CJ04	GSE311803	GSE311803	SG_GSE311803	challenge_non_drought	heat	root tip	Col-0	control	NA	GSE311803_raw_counts.txt.gz	Sample_LGL25-CJ04	NA
+GSE311803__Sample_LGL25-CJ05	GSE311803	GSE311803	SG_GSE311803	challenge_non_drought	heat	root tip	Col-0	control	NA	GSE311803_raw_counts.txt.gz	Sample_LGL25-CJ05	NA
+GSE311803__Sample_LGL25-CJ06	GSE311803	GSE311803	SG_GSE311803	challenge_non_drought	heat	root tip	Col-0	treated	NA	GSE311803_raw_counts.txt.gz	Sample_LGL25-CJ06	NA
+GSE311803__Sample_LGL25-CJ07	GSE311803	GSE311803	SG_GSE311803	challenge_non_drought	heat	root tip	Col-0	treated	NA	GSE311803_raw_counts.txt.gz	Sample_LGL25-CJ07	NA
+GSE311803__Sample_LGL25-CJ08	GSE311803	GSE311803	SG_GSE311803	challenge_non_drought	heat	root tip	Col-0	treated	NA	GSE311803_raw_counts.txt.gz	Sample_LGL25-CJ08	NA
+GSE311803__Sample_LGL25-CJ09	GSE311803	GSE311803	SG_GSE311803	challenge_non_drought	heat	root tip	Col-0	treated	NA	GSE311803_raw_counts.txt.gz	Sample_LGL25-CJ09	NA
+GSE311803__Sample_LGL25-CJ10	GSE311803	GSE311803	SG_GSE311803	challenge_non_drought	heat	root tip	Col-0	treated	NA	GSE311803_raw_counts.txt.gz	Sample_LGL25-CJ10	NA
