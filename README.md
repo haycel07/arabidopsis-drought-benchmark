@@ -3,7 +3,7 @@
 **Author:** Qichen Tang (ORCID: 0009-0001-3478-518X)  
 **Target Journal:** *Physiologia Plantarum* — Resource Article (*Computational biology and data-driven resources*, traditional subscription zero-APC route)  
 **Code License:** MIT (`LICENSE`) | **Data / Tables License:** CC BY 4.0 (`LICENSE_DATA.md`)  
-**Repository:** `https://github.com/haycel07/arabidopsis-drought-benchmark` (release tag `v2.5.0`; Zenodo persistent DOI to be minted upon GitHub release upload and inserted into `CITATION.cff`)
+**Repository:** `https://github.com/haycel07/arabidopsis-drought-benchmark` (release tag `v2.5.0`; Zenodo persistent DOI: [`10.5281/zenodo.24943697`](https://doi.org/10.5281/zenodo.24943697))
 
 ## Requirements & Pinned Environment
 - **Python >= 3.11** (verified on Python 3.14; pinned dependencies in `requirements.txt`).

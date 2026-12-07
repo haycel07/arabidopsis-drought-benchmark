@@ -9,6 +9,7 @@ authors:
     affiliation: "School of Life Sciences, Jiangsu Normal University, Xuzhou 221116, Jiangsu, China"
     email: tangqichen2007@gmail.com
 version: "2.5.0"
+doi: "10.5281/zenodo.24943697"
 date-released: "2026-12-07"
 license: MIT
 repository-code: "https://github.com/haycel07/arabidopsis-drought-benchmark"
