@@ -1,0 +1,11 @@
+marker_symbol	tair10_agi	geo_file_total_rows	geo_file_agi_rows	geo_file_symbol_rows	geo_raw_identifier_found	geo_col0_mean_count	in_ingested_GSE181083_counts_tsv	in_20226_cross_arm_intersection	in_15458_meta_analysis	provenance_note
+RD29A	AT5G52310	26988	17963	9025	LTI78	7211.81	False	False	True	Encoded as non-AGI symbol in GEO raw file; omitted from frozen 20,226 intersection, retained in 15,458 meta-analysis (k>=4)
+RD29B	AT5G52300	26988	17963	9025	LTI65	397.38	True	True	True	Mapped to AGI in GSE181083_counts.tsv and retained across all universes
+RAB18	AT5G66400	26988	17963	9025	RAB18	352.19	True	True	True	Mapped to AGI in GSE181083_counts.tsv and retained across all universes
+DREB2A	AT5G05410	26988	17963	9025	DREB2A	54.5	True	True	True	Mapped to AGI in GSE181083_counts.tsv and retained across all universes
+NCED3	AT3G14440	26988	17963	9025	NCED3	85.12	True	True	True	Mapped to AGI in GSE181083_counts.tsv and retained across all universes
+RD20	AT2G33380	26988	17963	9025	RD20	794.31	False	False	True	Encoded as non-AGI symbol in GEO raw file; omitted from frozen 20,226 intersection, retained in 15,458 meta-analysis (k>=4)
+ABF2	AT1G45249	26988	17963	9025	ABF2	433.25	True	True	True	Mapped to AGI in GSE181083_counts.tsv and retained across all universes
+ABF3	AT4G34000	26988	17963	9025	ABF3	685.62	True	True	True	Mapped to AGI in GSE181083_counts.tsv and retained across all universes
+P5CS1	AT2G39800	26988	17963	9025	P5CS1	4174.25	False	False	True	Encoded as non-AGI symbol in GEO raw file; omitted from frozen 20,226 intersection, retained in 15,458 meta-analysis (k>=4)
+PP2CA	AT3G11410	26988	17963	9025	PP2CA	1096.38	True	True	True	Mapped to AGI in GSE181083_counts.tsv and retained across all universes

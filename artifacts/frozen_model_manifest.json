@@ -1,0 +1,34 @@
+{
+  "protocol_version": "v1.2.2",
+  "frozen_at_cst": "2026-11-27T10:01:06+08:00",
+  "representation": "log2cpm",
+  "model": "L1_LogReg",
+  "selection_rule": "Among L1_LogReg and ElasticNet_LogReg on log2cpm and rank from nested soil LOSO, maximize the equal-weight mean of study-macro ROC-AUC and balanced accuracy; break ties by ROC-AUC, balanced accuracy, L1 before ElasticNet, then log2cpm before rank.",
+  "selection_input_path": "results/ml/loso_summary.tsv",
+  "selection_input_sha256": "43ceef8bc882a06af76ed6aa3fa663fa447378363acec57222d83e501cfa62dc",
+  "selection_score": 0.7203414351851851,
+  "development_input_sha256": "52b6d278d007c67e7adfe310671ff9019a0c154fd7387b4a178bdc6fe7b744d3",
+  "loso_roc_auc_mean": 0.7740162037037037,
+  "loso_balanced_accuracy_mean": 0.6666666666666666,
+  "model_path": "results/validation/frozen_model.joblib",
+  "model_sha256": "41ee6da8d74020dac133c389f7ca2d7b241a0a7db0cc1eb8950ba2917f27bc1f",
+  "features_path": "results/validation/frozen_model_features.tsv",
+  "features_sha256": "73a9778a873221ffc4fac7165bd8313b52d451044d0f0b0c5f8550a9a17519ac",
+  "n_nonzero_features": 6,
+  "train_study_groups": [
+    "SG_GSE134945",
+    "SG_GSE181083",
+    "SG_GSE196602",
+    "SG_GSE201379",
+    "SG_GSE206890",
+    "SG_GSE220276"
+  ],
+  "n_train_samples": 52,
+  "best_params": {
+    "select__k": 50,
+    "clf__C": 0.1
+  },
+  "decision_threshold": 0.5,
+  "random_seed": 42,
+  "coefficient_scale": "Standardized training features; positive coefficients favor the treated class."
+}

@@ -1,0 +1,2 @@
+metric	n_blocks	n_boot	conserved_cap_point	soilexcl_cap_point	capture_OR_point	capture_OR_block_ci95_lo	capture_OR_block_ci95_hi	rate_ratio_point	rate_ratio_block_ci95_lo	rate_ratio_block_ci95_hi	diff_block_ci95_lo	diff_block_ci95_hi	p_block_bootstrap
+C1_Conserved_vs_SoilExclusive_Capture_Skew	2245	2000	0.5263	0.1777	5.143	3.347	8.669	2.962	2.182	4.547	0.2663	0.4348	0.0004997501249375312

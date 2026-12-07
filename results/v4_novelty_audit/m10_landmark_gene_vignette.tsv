@@ -1,0 +1,12 @@
+AGI	Symbol	Biological_Role	Soil5_beta	Soil5_SE	Soil5_I2	ABA_beta	Mannitol_beta	Salt60m_LFC	Heat39C_LFC	Ext_GSE222529_LFC
+AT5G52310	RD29A	ABA/osmotic survival marker	2.302	0.752	97.7	5.603	-0.092	4.579	5.391	1.808
+AT5G52300	RD29B	ABA/osmotic survival marker	4.346	1.845	96.7	8.373		6.845	2.589	8.722
+AT3G14440	NCED3	ABA biosynthesis rate-limiting enzyme	1.712	0.553	93.9	2.144		4.642	2.315	1.859
+AT3G11410	PP2CA	Core ABA signaling phosphatase	1.884	0.389	95.9	3.748	-0.399	3.015	0.177	1.443
+AT1G45249	ABF2	ABA-responsive bZIP TF (AREB1)	1.578	0.432	96.4	2.452	-0.065	1.524	-0.643	1.222
+AT4G34000	ABF3	ABA-responsive bZIP TF	1.556	0.307	91.6	2.754	-0.367	3.106	0.004	1.268
+AT5G05410	DREB2A	Dual drought/heat AP2/ERF TF	0.871	0.61	93.3	3.179		3.835	7.041	
+AT5G37300	WSD1	Cuticular wax ester synthase (k-TSP up)	2.314	0.667	96.6	4.118		2.014		1.09
+AT4G08950	EXO	Cell-expansion growth regulator (k-TSP down)	-2.378	0.845	97.2	0.72	-1.639	-2.086	-4.033	0.204
+AT1G60190	PUB19	Drought U-box E3 ligase (k-TSP up)	3.344	0.919	97.5	6.911		6.194	2.416	2.055
+AT3G16530	LECRK	Biotic defense lectin receptor kinase (k-TSP down)	-3.297	0.693	96.2	-1.652		-0.905	0.797	-2.797

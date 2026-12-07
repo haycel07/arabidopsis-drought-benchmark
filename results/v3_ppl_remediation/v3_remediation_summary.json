@@ -1,0 +1,8 @@
+{
+  "mdes_info": {
+    "m_tests": 15458,
+    "bonferroni_rank1_p": 3.2345710958726877e-06,
+    "required_abs_t_df4_k5": 36.85968586154765,
+    "required_abs_t_df5_k6": 22.483567318895982
+  }
+}

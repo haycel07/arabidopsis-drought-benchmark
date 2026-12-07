@@ -1,0 +1,3 @@
+comparison	excl_same	excl_opp	excl_pct	other_same	other_opp	other_pct	odds_ratio	fisher_p
+Soil_Exclusive_vs_ABA	192	5	97.46	831	23	97.31	1.063	1.0
+Soil_Exclusive_vs_Mannitol	348	6	98.31	322	12	96.41	2.161	0.1524

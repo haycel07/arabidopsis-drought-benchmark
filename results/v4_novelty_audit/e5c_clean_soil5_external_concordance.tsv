@@ -1,0 +1,5 @@
+candidate_set	n_total	external_cohort	n_tested	n_untested	n_same_dir	pct_same_dir	n_fdr05_same_dir
+Soil5_Exploratory_1068	1068	GSE222529	1061	7	1033	97.36098020735156	683
+Soil5_Exploratory_1068	1068	GSE248433	1047	21	653	62.368672397325696	13
+Soil5_LOSO_Core_265	265	GSE222529	262	3	256	97.70992366412213	185
+Soil5_LOSO_Core_265	265	GSE248433	260	5	154	59.23076923076923	0

@@ -1,0 +1,85 @@
+gene_set	source	native	name	p_value_fdr	term_size	query_size	intersection_size
+Conserved_Core_380	GO:BP	GO:0009414	response to water deprivation	1.287014118714918e-11	348	380	38
+Conserved_Core_380	GO:BP	GO:0009415	response to water	1.287014118714918e-11	353	380	38
+Conserved_Core_380	GO:BP	GO:0001101	response to acid chemical	4.214363090685815e-11	371	380	38
+Conserved_Core_380	GO:BP	GO:0042221	response to chemical	3.878326601772665e-09	2009	380	98
+Conserved_Core_380	GO:BP	GO:0009737	response to abscisic acid	4.247829242912682e-09	459	380	39
+Conserved_Core_380	GO:BP	GO:0097305	response to alcohol	5.978201816034518e-09	467	380	39
+Conserved_Core_380	GO:BP	GO:1901700	response to oxygen-containing compound	1.3304607855746069e-08	1255	380	70
+Conserved_Core_380	GO:BP	GO:0050896	response to stimulus	7.198785400129906e-07	3960	380	149
+Conserved_Core_380	GO:BP	GO:0033993	response to lipid	1.4468983027156053e-05	753	380	44
+Conserved_Core_380	GO:BP	GO:0006950	response to stress	1.7511947398093128e-05	2556	380	103
+Conserved_Core_380	GO:BP	GO:0006970	response to osmotic stress	1.7924587651480045e-05	415	380	30
+Conserved_Core_380	GO:BP	GO:0009719	response to endogenous stimulus	9.850809421114447e-05	1102	380	54
+Conserved_Core_380	GO:BP	GO:0009725	response to hormone	9.850809421114447e-05	1102	380	54
+Conserved_Core_380	GO:BP	GO:0009651	response to salt stress	0.00021465081341532258	352	380	25
+Conserved_Core_380	KEGG	KEGG:04016	MAPK signaling pathway - plant	0.00034729962395049226	96	380	12
+Soil_Exclusive_197	GO:BP	GO:0006952	defense response	1.0527831747424899e-06	1003	197	38
+Soil_Exclusive_197	GO:BP	GO:0044419	biological process involved in interspecies interaction between organisms	1.0527831747424899e-06	931	197	36
+Soil_Exclusive_197	GO:BP	GO:0043207	response to external biotic stimulus	1.3886210101591712e-06	920	197	35
+Soil_Exclusive_197	GO:BP	GO:0009607	response to biotic stimulus	1.3886210101591712e-06	928	197	35
+Soil_Exclusive_197	GO:BP	GO:0051707	response to other organism	1.3886210101591712e-06	920	197	35
+Soil_Exclusive_197	GO:BP	GO:0009617	response to bacterium	4.37089927757899e-06	388	197	21
+Soil_Exclusive_197	GO:BP	GO:0009605	response to external stimulus	1.2001775485098379e-05	1074	197	36
+Soil_Exclusive_197	GO:BP	GO:0006950	response to stress	2.18642092902018e-05	2556	197	62
+Soil_Exclusive_197	GO:BP	GO:0042742	defense response to bacterium	5.194193201198134e-05	309	197	17
+Soil_Exclusive_197	GO:BP	GO:0140546	defense response to symbiont	0.00015066103255842453	264	197	15
+Soil_Exclusive_197	GO:BP	GO:0098542	defense response to other organism	0.00045295251321463166	291	197	15
+Soil_Exclusive_197	GO:BP	GO:0034050	symbiont-induced defense-related programmed cell death	0.0004718084346694098	79	197	8
+Soil_Exclusive_197	GO:BP	GO:0006955	immune response	0.0004718084346694098	226	197	13
+Soil_Exclusive_197	GO:BP	GO:0009626	plant-type hypersensitive response	0.0004718084346694098	78	197	8
+Soil_Exclusive_197	GO:BP	GO:0050896	response to stimulus	0.0004718084346694098	3960	197	79
+Soil_Exclusive_Down_140	GO:BP	GO:0006952	defense response	5.5762847411582714e-08	1003	140	33
+Soil_Exclusive_Down_140	GO:BP	GO:0044419	biological process involved in interspecies interaction between organisms	8.89291306803166e-08	931	140	31
+Soil_Exclusive_Down_140	GO:BP	GO:0043207	response to external biotic stimulus	1.4916788635670163e-07	920	140	30
+Soil_Exclusive_Down_140	GO:BP	GO:0009607	response to biotic stimulus	1.4916788635670163e-07	928	140	30
+Soil_Exclusive_Down_140	GO:BP	GO:0051707	response to other organism	1.4916788635670163e-07	920	140	30
+Soil_Exclusive_Down_140	GO:BP	GO:0009605	response to external stimulus	9.364365884106058e-07	1074	140	31
+Soil_Exclusive_Down_140	GO:BP	GO:0009617	response to bacterium	1.0391391247837108e-05	388	140	17
+Soil_Exclusive_Down_140	GO:BP	GO:0042742	defense response to bacterium	1.4715968665234525e-05	309	140	15
+Soil_Exclusive_Down_140	GO:BP	GO:0012501	programmed cell death	3.350506656413994e-05	133	140	10
+Soil_Exclusive_Down_140	GO:BP	GO:0009626	plant-type hypersensitive response	4.229837838386166e-05	78	140	8
+Soil_Exclusive_Down_140	GO:BP	GO:0050896	response to stimulus	4.229837838386166e-05	3960	140	63
+Soil_Exclusive_Down_140	GO:BP	GO:0034050	symbiont-induced defense-related programmed cell death	4.229837838386166e-05	79	140	8
+Soil_Exclusive_Down_140	GO:BP	GO:0140546	defense response to symbiont	5.4652689444646994e-05	264	140	13
+Soil_Exclusive_Down_140	GO:BP	GO:0006955	immune response	6.185965605189969e-05	226	140	12
+Soil_Exclusive_Down_140	GO:BP	GO:0002376	immune system process	6.945445161620185e-05	230	140	12
+Soil_Exclusive_Up_57	GO:BP	GO:0044042	glucan metabolic process	0.005321155335736735	142	57	6
+Soil_Exclusive_Up_57	GO:BP	GO:0005983	starch catabolic process	0.007296199162664175	18	57	3
+Soil_Exclusive_Up_57	GO:BP	GO:0005982	starch metabolic process	0.010373032492351412	62	57	4
+Soil_Exclusive_Up_57	GO:BP	GO:0009251	glucan catabolic process	0.012770170489619892	27	57	3
+Soil_Exclusive_Up_57	KEGG	KEGG:00500	Starch and sucrose metabolism	0.017256742031077563	103	57	4
+Soil_Exclusive_Up_57	GO:BP	GO:0009250	glucan biosynthetic process	0.0193177799714854	87	57	4
+Soil_Exclusive_Up_57	GO:BP	GO:0046514	ceramide catabolic process	0.0193177799714854	7	57	2
+Soil_Exclusive_Up_57	GO:BP	GO:0030149	sphingolipid catabolic process	0.020467885564272346	8	57	2
+Soil_Exclusive_Up_57	GO:BP	GO:0005976	polysaccharide metabolic process	0.027306062773955527	279	57	6
+Soil_Exclusive_Up_57	KEGG	KEGG:01110	Biosynthesis of secondary metabolites	0.03972904699420087	964	57	10
+Soil_Exclusive_Up_57	GO:BP	GO:0006979	response to oxidative stress	0.040660034945601393	308	57	6
+Soil_Exclusive_MissedByAll3Pubs	GO:BP	GO:0006952	defense response	1.221167736238292e-05	1003	162	32
+Soil_Exclusive_MissedByAll3Pubs	GO:BP	GO:0044419	biological process involved in interspecies interaction between organisms	1.5017005431203373e-05	931	162	30
+Soil_Exclusive_MissedByAll3Pubs	GO:BP	GO:0043207	response to external biotic stimulus	2.0336937982271288e-05	920	162	29
+Soil_Exclusive_MissedByAll3Pubs	GO:BP	GO:0009607	response to biotic stimulus	2.0336937982271288e-05	928	162	29
+Soil_Exclusive_MissedByAll3Pubs	GO:BP	GO:0051707	response to other organism	2.0336937982271288e-05	920	162	29
+Soil_Exclusive_MissedByAll3Pubs	GO:BP	GO:0009605	response to external stimulus	0.00011001495861837216	1074	162	30
+Soil_Exclusive_MissedByAll3Pubs	GO:BP	GO:0009617	response to bacterium	0.00042357442137383786	388	162	16
+Soil_Exclusive_MissedByAll3Pubs	GO:BP	GO:0042742	defense response to bacterium	0.0005329794451291868	309	162	14
+Soil_Exclusive_MissedByAll3Pubs	GO:BP	GO:0006950	response to stress	0.0011056480402122741	2556	162	49
+Soil_Exclusive_MissedByAll3Pubs	GO:BP	GO:0140546	defense response to symbiont	0.0019990190211865333	264	162	12
+Soil_Exclusive_MissedByAll3Pubs	GO:BP	GO:0006955	immune response	0.002143349203622705	226	162	11
+Soil_Exclusive_MissedByAll3Pubs	GO:BP	GO:0002376	immune system process	0.0023084152527273424	230	162	11
+Soil_Exclusive_MissedByAll3Pubs	GO:BP	GO:0098542	defense response to other organism	0.003967209881950771	291	162	12
+Soil_Exclusive_MissedByAll3Pubs	GO:BP	GO:0012501	programmed cell death	0.004454356504200356	133	162	8
+Soil_Exclusive_MissedByAll3Pubs	GO:BP	GO:0045087	innate immune response	0.004454356504200356	211	162	10
+ABA_Amplified_951	GO:BP	GO:0022402	cell cycle process	0.0014511147214777253	240	951	36
+ABA_Amplified_951	GO:BP	GO:0051321	meiotic cell cycle	0.0027469159304438747	100	951	20
+ABA_Amplified_951	GO:BP	GO:0007049	cell cycle	0.003524069509253903	382	951	47
+ABA_Amplified_951	GO:BP	GO:1903047	mitotic cell cycle process	0.0057761443692988315	67	951	15
+ABA_Amplified_951	GO:BP	GO:0019953	sexual reproduction	0.016303387910981702	148	951	23
+ABA_Amplified_951	GO:BP	GO:0000278	mitotic cell cycle	0.01647283283027503	93	951	17
+ABA_Amplified_951	GO:BP	GO:1903046	meiotic cell cycle process	0.01647283283027503	77	951	15
+ABA_Amplified_951	GO:BP	GO:0045324	late endosome to vacuole transport	0.01647283283027503	24	951	8
+ABA_Amplified_951	GO:BP	GO:0000819	sister chromatid segregation	0.02035536186370139	19	951	7
+ABA_Amplified_951	GO:BP	GO:0000280	nuclear division	0.04931488181376578	77	951	14
+Opposite_Sign_31	KEGG	KEGG:00062	Fatty acid elongation	0.012721052433260771	24	31	2
+Opposite_Sign_31	GO:BP	GO:0006950	response to stress	0.013622099260261308	2556	31	15
+Opposite_Sign_31	KEGG	KEGG:04626	Plant-pathogen interaction	0.017648516933403188	143	31	3

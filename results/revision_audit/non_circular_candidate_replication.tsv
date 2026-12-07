@@ -1,0 +1,4 @@
+discovery_stratum	n_genes	gse222529_tested	gse222529_dir_match	gse222529_dir_rate	gse222529_full_fdr05_dir_match	gse248433_tested	gse248433_dir_match	gse248433_dir_rate	gse248433_full_fdr05_dir_match
+All_110_Wald_Discovery_Candidates	110	106	104	0.9811320754716981	83	103	76	0.7378640776699029	1
+Core_19_All_6_LOSO_FDR_Sig	19	18	17	0.9444444444444444	15	18	13	0.7222222222222222	0
+Remaining_91_Partial_LOSO_FDR	91	88	87	0.9886363636363636	68	85	63	0.7411764705882353	1

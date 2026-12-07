@@ -1,0 +1,39 @@
+project:
+  name: "arabidopsis-drought-transferability-audit"
+  protocol_version: "v2.0"
+  frozen_date: "2026-11-27"
+  dry_lab_only: true
+
+paths:
+  # Use relative paths or override with local directories before running
+  project_root: "."
+  experiment_root: "./data_work"
+  cache_dir: "./data_work/cache"
+  raw_data_dir: "./data_work/raw"
+  quant_dir: "./data_work/quant"
+
+organism:
+  species: "Arabidopsis thaliana"
+  taxon_id: 3702
+  primary_genotype: "Col-0"
+  primary_tissue: "leaf/rosette"
+
+thresholds:
+  min_replicates_primary: 3
+  min_replicates_sensitivity: 2
+  deseq2_min_count: 10
+  meta_min_study_fraction: 0.60
+  meta_min_studies: 3
+  meta_fdr: 0.05
+  meta_abs_log2fc: 0.5
+  meta_direction_concordance: 0.75
+  ml_stability_freq: 0.60
+
+seeds:
+  global_seed: 42
+
+ncbi:
+  # Replace with your own email address before querying NCBI E-utilities
+  email: "YOUR_EMAIL@example.edu"
+  tool: "arabidopsis_drought_audit"
+  rate_limit_sec: 0.4

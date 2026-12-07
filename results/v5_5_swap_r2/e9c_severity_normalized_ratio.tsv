@@ -1,0 +1,13 @@
+design	studies	n_samples	n_se_genes	n_cu_genes	n_background_genes	mean_beta_soil_exclusive	mean_beta_conserved_up	mean_beta_background	severity_normalized_ratio_abs_SE_over_CU	abs_difference_SE_minus_CU	comparison	ratio_TM3	ratio_TC2	ratio_difference_TM3_minus_TC2	ratio_difference_bootstrap_ci95_lo	ratio_difference_bootstrap_ci95_hi	bootstrap_two_sided_p_difference_zero	n_gene_bootstrap	interpretation
+TM3_GSE181083	GSE181083	16.0	111.0	226.0	10973.0	-0.573	0.862	-0.004	0.664	-0.289									
+TM3_GSE196602	GSE196602	6.0	111.0	226.0	10973.0	-1.488	2.135	-0.119	0.697	-0.647									
+TM3_GSE206890	GSE206890	12.0	111.0	226.0	10973.0	-0.534	0.289	-0.032	1.848	0.245									
+TC2_GSE201379	GSE201379	6.0	111.0	226.0	10973.0	-1.336	1.585	-0.02	0.843	-0.249									
+TC2_GSE220276	GSE220276	6.0	111.0	226.0	10973.0	-1.104	1.909	-0.025	0.579	-0.804									
+EXT_GSE222529	GSE222529	6.0	111.0	226.0	10973.0	-0.676	1.213	-0.017	0.557	-0.537									
+EXT_GSE248433	GSE248433	12.0	111.0	226.0	10973.0	0.051	0.264	-0.023	0.195	-0.212									
+TM3_pooled	GSE181083;GSE196602;GSE206890	34.0	111.0	226.0	10973.0	-0.865	1.095	-0.051	0.79	-0.23									
+TC2_pooled	GSE201379;GSE220276	12.0	111.0	226.0	10973.0	-1.22	1.747	-0.023	0.698	-0.527									
+TM3_plus_TC2	GSE181083;GSE196602;GSE206890;GSE201379;GSE220276	46.0	111.0	226.0	10973.0	-1.007	1.356	-0.04	0.743	-0.349									
+GSE134945	GSE134945	6.0	111.0	226.0	10973.0	0.779	-0.251	0.016	3.101	0.528									
+											TM3_vs_TC2_severity_normalized_ratio	0.79	0.698	0.092	0.017	0.167	0.015	2000.0	relative defence-to-core ratio conserved; absolute magnitudes scale with severity/time

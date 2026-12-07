@@ -1,0 +1,2 @@
+n_aba_amplified_shared	med_abs_lfc_50uM	med_abs_lfc_100uM	mean_abs_lfc_50uM	mean_abs_lfc_100uM	pct_100uM_gt_50uM	mwu_p	conserved_captured_by_3pubs	soil_excl_captured_by_3pubs	soil_excl_missed_by_all3pubs	capture_or_conserved_vs_soilexcl	capture_p
+951	0.922	0.923	1.06	1.059	46.8	0.37515312119432176	200	35	162	5.14	1.4086218146371737e-16

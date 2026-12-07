@@ -1,0 +1,5 @@
+subset	n	R2_total_paradigm_plus_tissue	partial_R2_paradigm_given_tissue	df_p_given_t	partial_R2_tissue_given_paradigm	df_t_given_p	df_res	single_factor_paradigm_adj_R2	single_factor_perm_p_2000
+All_18	18	0.5022	0.3799	5	0.1271	2	10	0.1147	0.077
+Excl_GSE134945_17	17	0.6388	0.4814	5	0.1383	2	9	0.2734	0.002
+Unique16_SG_Excl_Bulk3_Heat39	16	0.5153	0.4017	4	0.1445	2	9	0.142	0.0525
+Unique15_SG_Excl_134945_Bulk3_Heat39	15	0.6727	0.5093	4	0.1623	2	8	0.3145	0.0005

@@ -1,0 +1,2 @@
+nested_5fold_loso_auc	nested_5fold_loso_bacc	perm1000_p_auc	perm1000_p_bacc	ext222_auc	ext222_bacc	ext248_auc	ext248_bacc	heat39_pos_rate	heat31_pos_rate
+1.0	0.988	0.001	0.001	1.0	1.0	0.5	0.417	0.0	0.0

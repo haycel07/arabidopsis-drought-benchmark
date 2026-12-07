@@ -3,4 +3,6 @@
 .venv/
 cache/
 *.joblib
+!artifacts/frozen_model.joblib
+!results/validation/frozen_model.joblib
 

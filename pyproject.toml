@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drought-audit"
+version = "2.5.0"
+description = "Two-tier polarity auditing, Modified-KH + 95% PI diagnostics, single-sample k-TSP/cCDRI decoding, and cross-study calibration for plant stress transcriptomics."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Qichen Tang", email = "tangqichen2007@gmail.com"}]
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "scipy>=1.11",
+    "scikit-learn>=1.4",
+]
+
+[project.scripts]
+drought-audit = "drought_audit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

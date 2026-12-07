@@ -1,0 +1,4 @@
+module	n_draws	null_mean_r_across_tfs	null_sd_r_across_tfs	observed_median_r	observed_max_r	median_specificity_z	genomic_inflation_lambda	n_matched_fdr_lt_0.05	n_tfs
+Conserved_Up	200	0.2277	0.3138	0.1625	0.9274	-6.641	179.717	39	162
+Soil_Ex_Down	200	-0.0564	0.3753	0.0666	0.7566	3.965	42.072	101	162
+ABA_NT	200	0.2564	0.266	0.3589	0.7536	4.916	196.093	94	162

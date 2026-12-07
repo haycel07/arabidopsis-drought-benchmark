@@ -1,0 +1,60 @@
+{
+  "meta_provenance_sensitivity": {
+    "full_6_studies": {
+      "n_eligible": 16765,
+      "median_I2": 60.99517459732427,
+      "wald_fdr_hits": 330,
+      "wald_candidates": 110,
+      "knha_fdr_hits": 0
+    },
+    "clean_5_studies_no_GSE181083_min_k3": {
+      "n_eligible": 17349,
+      "median_I2": 60.94487732841632,
+      "wald_fdr_hits": 309,
+      "wald_candidates": 88,
+      "knha_fdr_hits": 0,
+      "overlap_with_full_110": 49,
+      "sign_agreement_among_full_110": 110,
+      "beta_pearson_r_vs_full": 0.9852865263725898,
+      "beta_spearman_rho_vs_full": 0.9639286087325862
+    },
+    "clean_5_studies_no_GSE181083_min_k4": {
+      "n_eligible": 15865,
+      "median_I2": 62.44499855823675,
+      "wald_fdr_hits": 290,
+      "wald_candidates": 69,
+      "knha_fdr_hits": 0,
+      "overlap_with_full_110": 44
+    }
+  },
+  "exact_clopper_pearson_95ci": {
+    "thermal_pooled_0_of_16": [
+      0.0,
+      0.20590721420782268
+    ],
+    "thermal_treated_0_of_8": [
+      0.0,
+      0.36941664755281917
+    ],
+    "gse339580_heat_0_of_6": [
+      0.0,
+      0.45925812643990044
+    ],
+    "gse311803_heat_0_of_10": [
+      0.0,
+      0.3084971078187608
+    ],
+    "gse339580_salt_treated_3_of_3": [
+      0.2924017738212866,
+      1.0
+    ],
+    "gse248433_frozen_sens_1_of_6": [
+      0.00421074451448947,
+      0.6412345789976748
+    ],
+    "gse222529_frozen_sens_3_of_3": [
+      0.2924017738212866,
+      1.0
+    ]
+  }
+}

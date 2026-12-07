@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "drought-audit: Promoter-Aware Translation Geometry, Polarity Auditing, and Contrastive Ordinal Rulers in Arabidopsis thaliana Drought Transcriptomics"
+message: "If you use this software or curated benchmark resource, please cite this metadata."
+type: software
+authors:
+  - family-names: Tang
+    given-names: Qichen
+    orcid: "https://orcid.org/0009-0001-3478-518X"
+    affiliation: "School of Life Sciences, Jiangsu Normal University, Xuzhou 221116, Jiangsu, China"
+    email: tangqichen2007@gmail.com
+version: "2.5.0"
+date-released: "2026-12-07"
+license: MIT
+repository-code: "https://github.com/haycel07/arabidopsis-drought-benchmark"
+keywords:
+  - Arabidopsis thaliana
+  - drought transcriptomics
+  - promoter motif architecture
+  - polarity audit
+  - contrastive relative expression ordering
+  - k-TSP

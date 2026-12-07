@@ -1,0 +1,79 @@
+panel	contrast_id	cohort_class	evaluation_type	n_control	n_treated	auc_vote_fraction	auc_median_delta_log2cpm	sensitivity_at_ge3of5	specificity_at_ge3of5	n_pairs_found	panel_pair_definition
+Frozen_REO-5	GSE181083	time_matched_soil	in-sample_training_stratification	8	8	1.0	1.0	1.0	1.0	5	
+Frozen_REO-5	GSE196602	time_matched_soil	in-sample_training_stratification	3	3	1.0	1.0	1.0	1.0	5	
+Frozen_REO-5	GSE206890	time_matched_soil	in-sample_training_stratification	6	6	1.0	1.0	1.0	1.0	5	
+Frozen_REO-5	GSE201379	time_confounded_soil	in-sample_training_stratification	3	3	1.0	1.0	1.0	1.0	5	
+Frozen_REO-5	GSE220276	time_confounded_soil	in-sample_training_stratification	3	3	1.0	1.0	1.0	1.0	5	
+Frozen_REO-5	GSE222529	external_soil	in-sample_training_stratification	3	3	1.0	1.0	1.0	1.0	5	
+Frozen_REO-5	GSE248433	external_soil	in-sample_training_stratification	6	6	0.5	0.5	0.3333	0.5	5	
+Frozen_REO-5	GSE135607	ABA	in-sample_training_stratification	3	3	1.0	1.0	0.0	1.0	5	
+Frozen_REO-5	GSE225062	ABA	in-sample_training_stratification	3	3	1.0	1.0	1.0	1.0	5	
+Frozen_REO-5	GSE236189	ABA	in-sample_training_stratification	3	3	1.0	1.0	1.0	1.0	5	
+Frozen_REO-5	GSE60870	mannitol	in-sample_training_stratification	3	3	0.0	0.2222	0.0	1.0	5	
+Frozen_REO-5	GSE306047	mannitol	in-sample_training_stratification	3	3	0.1667	0.2222	0.0	1.0	5	
+Frozen_REO-5	GSE339443	mannitol	in-sample_training_stratification	3	3	0.5	1.0	0.0	1.0	5	
+Frozen_REO-5	GSE339580_salt	salt	in-sample_training_stratification	3	3	1.0	1.0	0.0	1.0	5	
+Frozen_REO-5	GSE339580_heat	heat	in-sample_training_stratification	3	3	0.0	0.0	0.0	1.0	5	
+Frozen_REO-5	GSE311803	heat	in-sample_training_stratification	5	5	0.5	0.16	0.0	1.0	5	
+Frozen_REO-5	GSE220276_Bulk3	low_water_agar	in-sample_training_stratification	3	3	1.0	0.8889	1.0	0.0	5	
+Frozen_REO-5	GSE134945	inverted_polarity_soil	in-sample_training_stratification	3	3	0.5	0.0	0.0	1.0	5	
+Frozen_REO-5	POOLED	time_matched_soil	in-sample_training_stratification	17	17	1.0	1.0	1.0	1.0	5	
+Frozen_REO-5	POOLED	time_confounded_soil	in-sample	6	6	1.0	1.0	1.0	1.0	5	
+Frozen_REO-5	POOLED	external_soil	in-sample	9	9	0.6852	0.7407	0.5556	0.6667	5	
+Frozen_REO-5	POOLED	ABA	in-sample	9	9	1.0	1.0	0.6667	1.0	5	
+Frozen_REO-5	POOLED	mannitol	in-sample	9	9	0.3148	0.5309	0.0	1.0	5	
+Frozen_REO-5	POOLED	salt	in-sample	3	3	1.0	1.0	0.0	1.0	5	
+Frozen_REO-5	POOLED	heat	in-sample	8	8	0.4297	0.0625	0.0	1.0	5	
+Frozen_REO-5	POOLED	low_water_agar	in-sample	3	3	1.0	0.8889	1.0	0.0	5	
+Frozen_Soil-REO-5	GSE181083	time_matched_soil	in-sample_training_stratification	8	8	1.0	1.0	1.0	1.0	5	
+Frozen_Soil-REO-5	GSE196602	time_matched_soil	in-sample_training_stratification	3	3	1.0	1.0	1.0	1.0	5	
+Frozen_Soil-REO-5	GSE206890	time_matched_soil	in-sample_training_stratification	6	6	1.0	1.0	1.0	1.0	5	
+Frozen_Soil-REO-5	GSE201379	time_confounded_soil	in-sample_training_stratification	3	3	1.0	1.0	1.0	1.0	5	
+Frozen_Soil-REO-5	GSE220276	time_confounded_soil	in-sample_training_stratification	3	3	1.0	1.0	1.0	1.0	5	
+Frozen_Soil-REO-5	GSE222529	external_soil	in-sample_training_stratification	3	3	1.0	0.8889	0.3333	1.0	5	
+Frozen_Soil-REO-5	GSE248433	external_soil	in-sample_training_stratification	6	6	0.75	0.5556	0.0	1.0	5	
+Frozen_Soil-REO-5	GSE135607	ABA	in-sample_training_stratification	3	3	0.5	0.0	0.0	1.0	5	
+Frozen_Soil-REO-5	GSE225062	ABA	in-sample_training_stratification	3	3	0.5	1.0	0.0	1.0	5	
+Frozen_Soil-REO-5	GSE236189	ABA	in-sample_training_stratification	3	3	0.6667	1.0	0.0	1.0	5	
+Frozen_Soil-REO-5	GSE60870	mannitol	in-sample_training_stratification	3	3	0.5	0.2222	0.0	1.0	5	
+Frozen_Soil-REO-5	GSE306047	mannitol	in-sample_training_stratification	3	3	1.0	1.0	0.3333	1.0	5	
+Frozen_Soil-REO-5	GSE339443	mannitol	in-sample_training_stratification	3	3	0.5	1.0	0.0	1.0	5	
+Frozen_Soil-REO-5	GSE339580_salt	salt	in-sample_training_stratification	3	3	0.5	1.0	0.0	1.0	5	
+Frozen_Soil-REO-5	GSE339580_heat	heat	in-sample_training_stratification	3	3	0.5	1.0	0.0	1.0	5	
+Frozen_Soil-REO-5	GSE311803	heat	in-sample_training_stratification	5	5	0.5	0.68	0.0	1.0	5	
+Frozen_Soil-REO-5	GSE220276_Bulk3	low_water_agar	in-sample_training_stratification	3	3	0.9444	1.0	1.0	0.3333	5	
+Frozen_Soil-REO-5	GSE134945	inverted_polarity_soil	in-sample_training_stratification	3	3	0.1667	0.0	0.0	1.0	5	
+Frozen_Soil-REO-5	POOLED	time_matched_soil	in-sample_training_stratification	17	17	1.0	1.0	1.0	1.0	5	
+Frozen_Soil-REO-5	POOLED	time_confounded_soil	in-sample	6	6	1.0	1.0	1.0	1.0	5	
+Frozen_Soil-REO-5	POOLED	external_soil	in-sample	9	9	0.8457	0.6296	0.1111	1.0	5	
+Frozen_Soil-REO-5	POOLED	ABA	in-sample	9	9	0.5556	0.8025	0.0	1.0	5	
+Frozen_Soil-REO-5	POOLED	mannitol	in-sample	9	9	0.5556	0.5802	0.1111	1.0	5	
+Frozen_Soil-REO-5	POOLED	salt	in-sample	3	3	0.5	1.0	0.0	1.0	5	
+Frozen_Soil-REO-5	POOLED	heat	in-sample	8	8	0.5	0.6406	0.0	1.0	5	
+Frozen_Soil-REO-5	POOLED	low_water_agar	in-sample	3	3	0.9444	1.0	1.0	0.3333	5	
+TM3-Soil-REO-5	GSE181083	time_matched_soil	in-sample_discovery	8	8	1.0	1.0	1.0	1.0	5	AT1G01250>AT3G16530; AT1G56600>AT4G13340; AT5G37300>AT4G08950; AT2G21590>AT3G01290; AT3G27250>AT5G65390
+TM3-Soil-REO-5	GSE196602	time_matched_soil	in-sample_discovery	3	3	1.0	1.0	1.0	1.0	5	AT1G01250>AT3G16530; AT1G56600>AT4G13340; AT5G37300>AT4G08950; AT2G21590>AT3G01290; AT3G27250>AT5G65390
+TM3-Soil-REO-5	GSE206890	time_matched_soil	in-sample_discovery	6	6	1.0	1.0	1.0	1.0	5	AT1G01250>AT3G16530; AT1G56600>AT4G13340; AT5G37300>AT4G08950; AT2G21590>AT3G01290; AT3G27250>AT5G65390
+TM3-Soil-REO-5	GSE201379	time_confounded_soil	out-of-sample_temporal_external	3	3	1.0	1.0	1.0	1.0	5	AT1G01250>AT3G16530; AT1G56600>AT4G13340; AT5G37300>AT4G08950; AT2G21590>AT3G01290; AT3G27250>AT5G65390
+TM3-Soil-REO-5	GSE220276	time_confounded_soil	out-of-sample_temporal_external	3	3	1.0	1.0	1.0	1.0	5	AT1G01250>AT3G16530; AT1G56600>AT4G13340; AT5G37300>AT4G08950; AT2G21590>AT3G01290; AT3G27250>AT5G65390
+TM3-Soil-REO-5	GSE222529	external_soil	out-of-sample_external	3	3	1.0	1.0	0.6667	1.0	5	AT1G01250>AT3G16530; AT1G56600>AT4G13340; AT5G37300>AT4G08950; AT2G21590>AT3G01290; AT3G27250>AT5G65390
+TM3-Soil-REO-5	GSE248433	external_soil	out-of-sample_external	6	6	0.5	0.5	0.0	1.0	5	AT1G01250>AT3G16530; AT1G56600>AT4G13340; AT5G37300>AT4G08950; AT2G21590>AT3G01290; AT3G27250>AT5G65390
+TM3-Soil-REO-5	GSE135607	ABA	out-of-sample_external	3	3	0.5	0.1111	0.0	1.0	5	AT1G01250>AT3G16530; AT1G56600>AT4G13340; AT5G37300>AT4G08950; AT2G21590>AT3G01290; AT3G27250>AT5G65390
+TM3-Soil-REO-5	GSE225062	ABA	out-of-sample_external	3	3	0.5	1.0	0.0	1.0	5	AT1G01250>AT3G16530; AT1G56600>AT4G13340; AT5G37300>AT4G08950; AT2G21590>AT3G01290; AT3G27250>AT5G65390
+TM3-Soil-REO-5	GSE236189	ABA	out-of-sample_external	3	3	1.0	1.0	0.0	1.0	5	AT1G01250>AT3G16530; AT1G56600>AT4G13340; AT5G37300>AT4G08950; AT2G21590>AT3G01290; AT3G27250>AT5G65390
+TM3-Soil-REO-5	GSE60870	mannitol	out-of-sample_external	3	3	0.3333	0.0	0.0	1.0	5	AT1G01250>AT3G16530; AT1G56600>AT4G13340; AT5G37300>AT4G08950; AT2G21590>AT3G01290; AT3G27250>AT5G65390
+TM3-Soil-REO-5	GSE306047	mannitol	out-of-sample_external	3	3	1.0	1.0	0.0	1.0	5	AT1G01250>AT3G16530; AT1G56600>AT4G13340; AT5G37300>AT4G08950; AT2G21590>AT3G01290; AT3G27250>AT5G65390
+TM3-Soil-REO-5	GSE339443	mannitol	out-of-sample_external	3	3	0.5	0.7778	0.0	1.0	5	AT1G01250>AT3G16530; AT1G56600>AT4G13340; AT5G37300>AT4G08950; AT2G21590>AT3G01290; AT3G27250>AT5G65390
+TM3-Soil-REO-5	GSE339580_salt	salt	out-of-sample_external	3	3	0.5	1.0	0.0	1.0	5	AT1G01250>AT3G16530; AT1G56600>AT4G13340; AT5G37300>AT4G08950; AT2G21590>AT3G01290; AT3G27250>AT5G65390
+TM3-Soil-REO-5	GSE339580_heat	heat	out-of-sample_external	3	3	0.5	1.0	0.0	1.0	5	AT1G01250>AT3G16530; AT1G56600>AT4G13340; AT5G37300>AT4G08950; AT2G21590>AT3G01290; AT3G27250>AT5G65390
+TM3-Soil-REO-5	GSE311803	heat	out-of-sample_external	5	5	0.5	0.12	0.0	1.0	5	AT1G01250>AT3G16530; AT1G56600>AT4G13340; AT5G37300>AT4G08950; AT2G21590>AT3G01290; AT3G27250>AT5G65390
+TM3-Soil-REO-5	GSE220276_Bulk3	low_water_agar	out-of-sample_external	3	3	1.0	1.0	1.0	0.0	5	AT1G01250>AT3G16530; AT1G56600>AT4G13340; AT5G37300>AT4G08950; AT2G21590>AT3G01290; AT3G27250>AT5G65390
+TM3-Soil-REO-5	GSE134945	inverted_polarity_soil	out-of-sample_external	3	3	0.1667	0.0	0.0	1.0	5	AT1G01250>AT3G16530; AT1G56600>AT4G13340; AT5G37300>AT4G08950; AT2G21590>AT3G01290; AT3G27250>AT5G65390
+TM3-Soil-REO-5	POOLED	time_matched_soil	in-sample_discovery	17	17	1.0	1.0	1.0	1.0	5	AT1G01250>AT3G16530; AT1G56600>AT4G13340; AT5G37300>AT4G08950; AT2G21590>AT3G01290; AT3G27250>AT5G65390
+TM3-Soil-REO-5	POOLED	time_confounded_soil	out-of-sample_pooled_external	6	6	1.0	1.0	1.0	1.0	5	AT1G01250>AT3G16530; AT1G56600>AT4G13340; AT5G37300>AT4G08950; AT2G21590>AT3G01290; AT3G27250>AT5G65390
+TM3-Soil-REO-5	POOLED	external_soil	out-of-sample_pooled_external	9	9	0.6852	0.5556	0.2222	1.0	5	AT1G01250>AT3G16530; AT1G56600>AT4G13340; AT5G37300>AT4G08950; AT2G21590>AT3G01290; AT3G27250>AT5G65390
+TM3-Soil-REO-5	POOLED	ABA	out-of-sample_pooled_external	9	9	0.6667	0.8642	0.0	1.0	5	AT1G01250>AT3G16530; AT1G56600>AT4G13340; AT5G37300>AT4G08950; AT2G21590>AT3G01290; AT3G27250>AT5G65390
+TM3-Soil-REO-5	POOLED	mannitol	out-of-sample_pooled_external	9	9	0.5185	0.4938	0.0	1.0	5	AT1G01250>AT3G16530; AT1G56600>AT4G13340; AT5G37300>AT4G08950; AT2G21590>AT3G01290; AT3G27250>AT5G65390
+TM3-Soil-REO-5	POOLED	salt	out-of-sample_pooled_external	3	3	0.5	1.0	0.0	1.0	5	AT1G01250>AT3G16530; AT1G56600>AT4G13340; AT5G37300>AT4G08950; AT2G21590>AT3G01290; AT3G27250>AT5G65390
+TM3-Soil-REO-5	POOLED	heat	out-of-sample_pooled_external	8	8	0.5	0.5625	0.0	1.0	5	AT1G01250>AT3G16530; AT1G56600>AT4G13340; AT5G37300>AT4G08950; AT2G21590>AT3G01290; AT3G27250>AT5G65390
+TM3-Soil-REO-5	POOLED	low_water_agar	out-of-sample_pooled_external	3	3	1.0	1.0	1.0	0.0	5	AT1G01250>AT3G16530; AT1G56600>AT4G13340; AT5G37300>AT4G08950; AT2G21590>AT3G01290; AT3G27250>AT5G65390

@@ -1,0 +1,80 @@
+{
+  "moderated_kh": {
+    "Soil6_Full_k4": {
+      "Wald_FDR05": {
+        "n_genes": 330,
+        "canonical_hits_of_10": 1,
+        "gse222529_dir_rate": 0.9412,
+        "gse222529_fdr05_rate": 0.5108,
+        "gse248433_dir_rate": 0.764
+      },
+      "Unmodified_KH_FDR05": {
+        "n_genes": 0,
+        "canonical_hits_of_10": 0,
+        "gse222529_dir_rate": null,
+        "gse222529_fdr05_rate": null,
+        "gse248433_dir_rate": null
+      },
+      "Modified_KH_FDR05": {
+        "n_genes": 0,
+        "canonical_hits_of_10": 0,
+        "gse222529_dir_rate": null,
+        "gse222529_fdr05_rate": null,
+        "gse248433_dir_rate": null
+      },
+      "EB_Moderated_KH_FDR05": {
+        "n_genes": 114,
+        "canonical_hits_of_10": 0,
+        "gse222529_dir_rate": 0.9279,
+        "gse222529_fdr05_rate": 0.5676,
+        "gse248433_dir_rate": 0.7838
+      },
+      "EB_Moderated_KH_Candidates": {
+        "n_genes": 41,
+        "canonical_hits_of_10": 0,
+        "gse222529_dir_rate": 0.9487,
+        "gse222529_fdr05_rate": 0.7949,
+        "gse248433_dir_rate": 0.7368
+      },
+      "PI95_Excludes_Zero_among_EB_Cands": 9
+    },
+    "Soil5_noGSE134945_k4": {
+      "Wald_FDR05": {
+        "n_genes": 2009,
+        "canonical_hits_of_10": 7,
+        "gse222529_dir_rate": 0.9428,
+        "gse222529_fdr05_rate": 0.489,
+        "gse248433_dir_rate": 0.6261
+      },
+      "Unmodified_KH_FDR05": {
+        "n_genes": 0,
+        "canonical_hits_of_10": 0,
+        "gse222529_dir_rate": null,
+        "gse222529_fdr05_rate": null,
+        "gse248433_dir_rate": null
+      },
+      "Modified_KH_FDR05": {
+        "n_genes": 0,
+        "canonical_hits_of_10": 0,
+        "gse222529_dir_rate": null,
+        "gse222529_fdr05_rate": null,
+        "gse248433_dir_rate": null
+      },
+      "EB_Moderated_KH_FDR05": {
+        "n_genes": 1233,
+        "canonical_hits_of_10": 6,
+        "gse222529_dir_rate": 0.9526,
+        "gse222529_fdr05_rate": 0.5331,
+        "gse248433_dir_rate": 0.6373
+      },
+      "EB_Moderated_KH_Candidates": {
+        "n_genes": 691,
+        "canonical_hits_of_10": 6,
+        "gse222529_dir_rate": 0.9738,
+        "gse222529_fdr05_rate": 0.6798,
+        "gse248433_dir_rate": 0.6341
+      },
+      "PI95_Excludes_Zero_among_EB_Cands": 68
+    }
+  }
+}

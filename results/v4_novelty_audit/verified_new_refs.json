@@ -1,0 +1,129 @@
+[
+  {
+    "key": "Geman2004",
+    "year": 2004,
+    "authors": [
+      "Geman, Donald",
+      "d'Avignon, Christian",
+      "Naiman, Daniel Q.",
+      "Winslow, Raimond L."
+    ],
+    "title": "Classifying Gene Expression Profiles from Pairwise mRNA Comparisons",
+    "journal": "Statistical Applications in Genetics and Molecular Biology",
+    "volume": "3",
+    "issue": "1",
+    "page": "1-19",
+    "doi": "10.2202/1544-6115.1071"
+  },
+  {
+    "key": "Tan2005",
+    "year": 2005,
+    "authors": [
+      "Tan, A. C.",
+      "Naiman, D. Q.",
+      "Xu, L.",
+      "Winslow, R. L.",
+      "Geman, D."
+    ],
+    "title": "Simple decision rules for classifying human cancers from gene expression profiles",
+    "journal": "Bioinformatics",
+    "volume": "21",
+    "issue": "20",
+    "page": "3896-3904",
+    "doi": "10.1093/bioinformatics/bti631"
+  },
+  {
+    "key": "Thalmann2017",
+    "year": 2017,
+    "authors": [
+      "Thalmann, Matthias",
+      "Santelia, Diana"
+    ],
+    "title": "Starch as a determinant of plant fitness under abiotic stress",
+    "journal": "New Phytologist",
+    "volume": "214",
+    "issue": "3",
+    "page": "943-951",
+    "doi": "10.1111/nph.14491"
+  },
+  {
+    "key": "Sakuma2006",
+    "year": 2006,
+    "authors": [
+      "Sakuma, Yoh",
+      "Maruyama, Kyonoshin",
+      "Qin, Feng",
+      "Osakabe, Yuriko",
+      "Shinozaki, Kazuo",
+      "Yamaguchi-Shinozaki, Kazuko"
+    ],
+    "title": "Dual function of an\n                    <i>Arabidopsis</i>\n                    transcription factor DREB2A in water-stress-responsive and heat-stress-responsive gene expression",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "volume": "103",
+    "issue": "49",
+    "page": "18822-18827",
+    "doi": "10.1073/pnas.0605639103"
+  },
+  {
+    "key": "Yoshida2010",
+    "year": 2010,
+    "authors": [
+      "Yoshida, Takuya",
+      "Fujita, Yasunari",
+      "Sayama, Hiroko",
+      "Kidokoro, Satoshi",
+      "Maruyama, Kyonoshin",
+      "Mizoi, Junya",
+      "Shinozaki, Kazuo",
+      "Yamaguchi-Shinozaki, Kazuko"
+    ],
+    "title": "AREB1, AREB2, and ABF3 are master transcription factors that cooperatively regulate ABRE-dependent ABA signaling involved in drought stress tolerance and require ABA for full activation",
+    "journal": "The Plant Journal",
+    "volume": "61",
+    "issue": "4",
+    "page": "672-685",
+    "doi": "10.1111/j.1365-313x.2009.04092.x"
+  },
+  {
+    "key": "HakkakGenetica2026",
+    "year": 2026,
+    "authors": [
+      "Hakkak, Maryam Mehdizadeh",
+      "Tohidfar, Masoud"
+    ],
+    "title": "Identifying a conserved transcriptional signature of drought and salt stress in Arabidopsis thaliana through meta-analysis, consensus network analysis, and deep learning",
+    "journal": "Genetica",
+    "volume": "154",
+    "issue": "1",
+    "page": "9",
+    "doi": "10.1007/s10709-026-00261-y"
+  },
+  {
+    "key": "HakkakSciRep2026",
+    "year": 2026,
+    "authors": [
+      "Mehdizadeh Hakkak, Maryam",
+      "Tohidfar, Masoud"
+    ],
+    "title": "Uncovering core regulators of multi-abiotic stress adaptation in Arabidopsis thaliana through integrative meta-analysis and machine learning with RT-qPCR validation",
+    "journal": "Scientific Reports",
+    "volume": "16",
+    "issue": "1",
+    "page": "27206",
+    "doi": "10.1038/s41598-026-58347-8"
+  },
+  {
+    "key": "HakkakBMC2026",
+    "year": 2026,
+    "authors": [
+      "Mehdizadeh Hakkak, Maryam",
+      "Tohidfar, Masoud"
+    ],
+    "title": "Integrative cross-platform transcriptomic analysis coupled with machine learning identifies candidate biomarkers of abiotic stress resilience in Arabidopsis thaliana",
+    "journal": "BMC Plant Biology",
+    "volume": "26",
+    "issue": "1",
+    "page": "619",
+    "doi": "10.1186/s12870-026-08451-8"
+  }
+]

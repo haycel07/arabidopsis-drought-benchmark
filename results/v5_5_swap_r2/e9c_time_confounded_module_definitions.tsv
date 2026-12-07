@@ -1,0 +1,9 @@
+module	definition_class	selection_rule	n_genes	overlap_with_v53_soilexcl_down	jaccard_with_v53_soilexcl_down	overlap_with_v53_conserved_up	jaccard_with_v53_conserved_up	mean_soil5_beta	mean_aba_beta
+TM3_Soil_Exclusive_Down	time_matched	robust_TM3_down_no_ABA	334	58	0.1394	0	0.0	-1.195	-0.27
+TM3_Soil_Exclusive_Strict	time_matched_strict	robust_TM3_down_|ABA|<0.25	97	58	0.324	0	0.0	-1.075	-0.01
+TC2_Soil_Exclusive_Down	time_confounded	robust_TC2_down_no_ABA	392	54	0.113	0	0.0	-0.9	-0.262
+V53_Soil_Exclusive_Down	v5.3_definition	Soil5_candidate_|ABA|<0.25	140	140	1.0	0	0.0	-0.977	-0.004
+TM3_Conserved_Core_Up	time_matched	robust_TM3_up_ABA_up	199	0	0.0	131	0.3958	1.497	2.463
+TC2_Conserved_Core_Up	time_confounded	robust_TC2_up_ABA_up	311	0	0.0	176	0.4422	1.245	2.179
+V53_Conserved_Core_Up	v5.3_definition	Conserved_Soil_ABA_up	263	0	0.0	263	1.0	1.384	2.268
+Background	reference	neither_regime_no_ABA	10973	0	0.0	0	0.0	-0.041	-0.038

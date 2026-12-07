@@ -1,0 +1,4 @@
+gene_group	n_genes	mean_beta_time_matched	mean_beta_time_confounded	mean_delta_tc_minus_tm	median_abs_beta_time_matched	median_abs_beta_time_confounded	paired_wilcoxon_abs_beta_p	pearson_r_tm_vs_tc	ols_slope_tc_on_tm	ols_slope_bootstrap_ci95_lo	ols_slope_bootstrap_ci95_hi	fold_change_tc_over_tm	fdr_bh
+V53_Soil_Exclusive_Down	111	-0.653	-1.232	-0.579	0.585	1.071	5.583508861876269e-17	0.49	0.831	0.518	1.174	1.887	5.583508861876269e-17
+V53_Conserved_Core_Up	226	0.868	1.606	0.737	0.624	1.401	1.3919603844684176e-33	0.69	0.738	0.508	1.107	1.849	2.0879405767026263e-33
+Background	10973	-0.021	-0.03	-0.009	0.108	0.281	0.0	0.636	1.364	1.253	1.474	1.438	0.0

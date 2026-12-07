@@ -1,0 +1,7 @@
+design	estimator	pool_size_k	n_inverted	contamination_pct	clean_ref_cands	contam_cands	cand_loss_pct	clean_i2	contam_i2	i2_delta_pp
+Observed_Soil6_AsIs_vs_Soil5 (no_replacement)	REML	6	1	16.7	1069.0	105.0	90.2	53.2	60.7	7.5
+Exact_WithoutRepl_k5 (4clean+1inv vs 5clean)	REML	5	1	20.0	1069.0	51.0	95.2	53.2	60.7	7.5
+Exact_WithoutRepl_k4 (3clean+1inv vs 4clean)	REML	4	1	25.0	469.0	43.0	90.8	50.1	60.4	10.2
+Observed_Soil6_AsIs_vs_Soil5 (no_replacement)	DL	6	1	16.7	1357.0	258.0	81.0	53.2	60.7	7.5
+Exact_WithoutRepl_k5 (4clean+1inv vs 5clean)	DL	5	1	20.0	1357.0	78.0	94.3	53.2	60.7	7.5
+Exact_WithoutRepl_k4 (3clean+1inv vs 4clean)	DL	4	1	25.0	636.0	46.0	92.8	50.1	60.4	10.2

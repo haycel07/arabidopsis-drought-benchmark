@@ -1,0 +1,5 @@
+gene_group	n_genes	mean_frac_drought	mean_frac_study	mean_frac_inter	mean_frac_resid	mean_sum_check	median_frac_drought	median_frac_study	median_sbr	median_sbr_pct	min_sbr_pct	max_sbr_pct	mwu_p_vs_all_sbr	mwu_p_vs_all_drought
+All_Expressed_Genes	19890	0.0446	0.5579	0.0784	0.3191	1.0	0.0189	0.5991	0.0306	50.0	0.01	100.0		
+Canonical_Markers_6of9	6	0.2815	0.4087	0.1799	0.1299	1.0	0.3442	0.4425	0.6308	97.88	68.84	99.5	0.00022895887513487844	8.922551314127584e-05
+Pooled_Top100_FStat	100	0.473	0.192	0.1832	0.1517	1.0	0.4612	0.1926	1.2049	99.58	98.69	99.99		
+Frozen_Soil_Lasso_6	6	0.5502	0.1402	0.1322	0.1774	1.0	0.5818	0.1244	2.1209	99.93	99.71	99.99		

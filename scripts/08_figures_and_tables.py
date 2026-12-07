@@ -101,8 +101,19 @@ def figure_cohorts(cohorts):
             ax.axhspan(start - 0.5, end - 0.5, color=("#e9f2f6", "#f6f4ec")[index % 2], zorder=0)
         deg.text(1.02, (start + end - 1) / 2, label, fontsize=8,
                  transform=deg.get_yaxis_transform(), va="center", color=INK)
-    labels = [f"{cid}  |  {row.geo_release_year if pd.notna(row.geo_release_year) else 'Year unavailable'}"
-              f"  |  {row.tissue if pd.notna(row.tissue) else 'Tissue unavailable'}" for cid, row in cohorts.iterrows()]
+    verified_meta = {
+        "GSE339580_salt": ("2026", "whole seedlings (9d)"),
+        "GSE339580_heat": ("2026", "whole seedlings (9d)"),
+        "GSE311803": ("2026", "root tip"),
+    }
+    labels = []
+    for cid, row in cohorts.iterrows():
+        if cid in verified_meta:
+            yr, tis = verified_meta[cid]
+        else:
+            yr = str(int(row.geo_release_year)) if pd.notna(row.geo_release_year) else "Year unavailable"
+            tis = str(row.tissue) if pd.notna(row.tissue) else "Tissue unavailable"
+        labels.append(f"{cid}  |  {yr}  |  {tis}")
     sample.barh(y, cohorts.n_control, color=BLUE, label="Control", height=0.62)
     sample.barh(y, cohorts.n_treated, left=cohorts.n_control, color=ORANGE, label="Treated", height=0.62)
     sample.set_yticks(y, labels, fontsize=8)
@@ -138,12 +149,12 @@ def figure_meta(cohorts, soil, references):
         previous = -np.inf
         gap = volcano.get_ylim()[1] * 0.055
         custom_offsets = {
-            "RD29A": (-0.95, 0.20, "right"),
-            "NCED3": (-0.65, 1.35, "right"),
-            "RAB18": (0.28, -0.58, "left"),
-            "P5CS1": (0.75, 1.65, "left"),
-            "PP2CA": (0.55, 1.45, "left"),
-            "RD29B": (0.45, 1.65, "left"),
+            "RD29A": (-1.15, -0.35, "right"),
+            "NCED3": (-0.95, 1.55, "right"),
+            "RAB18": (0.45, -0.85, "left"),
+            "P5CS1": (1.15, 2.35, "left"),
+            "PP2CA": (0.75, 1.95, "left"),
+            "RD29B": (0.65, 2.25, "left"),
         }
         for row in group.sort_values("score").itertuples():
             ypos = max(row.score, gap, previous + gap)

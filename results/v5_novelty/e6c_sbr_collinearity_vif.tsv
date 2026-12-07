@@ -1,0 +1,4 @@
+predictor	VIF	pearson_r_with_sbr	spearman_rho_with_sbr
+sbr_pct	1.477	1.0	1.0
+abs_soil5_beta	1.479	0.568	0.683
+mean_expr	1.006	-0.059	-0.064
